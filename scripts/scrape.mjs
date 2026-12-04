@@ -19,10 +19,19 @@ async function get(url, cacheName) {
   if (!REFRESH) {
     try { return await fs.readFile(file, 'utf8'); } catch {}
   }
-  await sleep(DELAY);
-  const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; heritage-study-site data collection; low-rate)' } });
-  if (!res.ok) throw new Error(`${res.status} ${url}`);
-  const html = await res.text();
+  let html;
+  for (let attempt = 1; ; attempt++) {
+    await sleep(DELAY * attempt);
+    try {
+      const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; heritage-study-site data collection; low-rate)' } });
+      if (!res.ok) throw new Error(`${res.status} ${url}`);
+      html = await res.text();
+      break;
+    } catch (e) {
+      if (attempt >= 4) throw e;
+      console.warn(`重試 ${attempt}：${url}（${e.message}）`);
+    }
+  }
   await fs.writeFile(file, html);
   return html;
 }
@@ -87,14 +96,22 @@ function parseStory(html) {
 }
 
 function parseCulturalProperties(html) {
-  const root = parse(html);
-  return root.querySelectorAll('.con_cultural ul.list > li > a').map((a) => ({
-    name: clean(a.querySelector('.st em')?.innerHTML || ''),
-    kana: clean(a.querySelector('.st span')?.innerHTML || ''),
-    status: clean(a.querySelector('.status')?.innerHTML || ''),
-    location: clean(a.querySelector('.spot')?.innerHTML || ''),
-    url: BASE + (a.getAttribute('href') || ''),
-  }));
+  // 部分頁面 HTML 不完整，改用每個文化財連結逐一解析
+  const i = html.indexOf('class="con_cultural"');
+  const part = i >= 0 ? html.slice(i, html.indexOf('</main>', i)) : html;
+  const re = /<a href="(\/ja\/culturalproperties\/result\/\d+\/)" class="over">([\s\S]*?)<\/a>/g;
+  const out = [];
+  for (const m of part.matchAll(re)) {
+    const a = parse(m[2]);
+    out.push({
+      name: clean(a.querySelector('.st em')?.innerHTML || ''),
+      kana: clean(a.querySelector('.st span')?.innerHTML || ''),
+      status: clean(a.querySelector('.status')?.innerHTML || ''),
+      location: clean(a.querySelector('.spot')?.innerHTML || ''),
+      url: BASE + m[1],
+    });
+  }
+  return out;
 }
 
 await fs.mkdir(RAW, { recursive: true });

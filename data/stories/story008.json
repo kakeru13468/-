@@ -39,5 +39,258 @@
     "玄宮楽々園",
     "オイサデ漁"
   ],
-  "culturalProperties": []
+  "culturalProperties": [
+    {
+      "name": "比叡山延暦寺",
+      "kana": "ひえいざんえんりゃくじ",
+      "status": "世界文化遺産、国史跡・天然記念物・国宝・重要文化財・登録有形文化財、県指定",
+      "location": "滋賀県大津市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/104/"
+    },
+    {
+      "name": "三井寺（園城寺）",
+      "kana": "みいでら（おんじょうじ）",
+      "status": "国宝・重要文化財、県指定",
+      "location": "滋賀県大津市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/106/"
+    },
+    {
+      "name": "日吉大社",
+      "kana": "ひよしたいしゃ",
+      "status": "国宝・重要文化財、県指定",
+      "location": "滋賀県大津市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/108/"
+    },
+    {
+      "name": "西教寺",
+      "kana": "さいきょうじ",
+      "status": "重要文化財、登録有形文化財",
+      "location": "滋賀県大津市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/110/"
+    },
+    {
+      "name": "石山寺",
+      "kana": "いしやまでら",
+      "status": "国宝・重要文化財・天然記念物",
+      "location": "滋賀県大津市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/112/"
+    },
+    {
+      "name": "白鬚神社",
+      "kana": "しらひげじんじゃ",
+      "status": "重要文化財・登録有形文化財",
+      "location": "滋賀県高島市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/114/"
+    },
+    {
+      "name": "シコブチ信仰",
+      "kana": "しこぶちしんこう",
+      "status": "重要文化財",
+      "location": "滋賀県高島市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/116/"
+    },
+    {
+      "name": "海津・西浜・知内の水辺景観",
+      "kana": "たかしましかいづ・にしはま・ちないのみずべけいかん",
+      "status": "重要文化的景観",
+      "location": "滋賀県高島市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/118/"
+    },
+    {
+      "name": "針江・霜降の水辺景観",
+      "kana": "たかしましはりえ・しもふりのみずべけいかん",
+      "status": "重要文化的景観",
+      "location": "滋賀県高島市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/120/"
+    },
+    {
+      "name": "大溝の水辺景観",
+      "kana": "おおみぞのみずべけいかん",
+      "status": "重要文化的景観",
+      "location": "滋賀県高島市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/122/"
+    },
+    {
+      "name": "長命寺",
+      "kana": "ちょうめいじ",
+      "status": "重要文化財、県指定",
+      "location": "滋賀県近江八幡市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/124/"
+    },
+    {
+      "name": "伊崎寺",
+      "kana": "いさきじ",
+      "status": "重要文化財",
+      "location": "滋賀県近江八幡市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/126/"
+    },
+    {
+      "name": "近江八幡の水郷",
+      "kana": "おうみはちまんのすいごう",
+      "status": "重要文化的景観",
+      "location": "滋賀県近江八幡市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/128/"
+    },
+    {
+      "name": "沖島",
+      "kana": "",
+      "status": "未指定",
+      "location": "滋賀県近江八幡市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/130/"
+    },
+    {
+      "name": "伊庭の水辺景観",
+      "kana": "いばのみずべけいかん",
+      "status": "重要文化的景観・県指定有形文化財・市指定有形文化財・県選択民俗文化財",
+      "location": "滋賀県東近江市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/132/"
+    },
+    {
+      "name": "五個荘金堂のまちなみ",
+      "kana": "ごかしょうこんどうのまちなみ",
+      "status": "重要伝統的建造物群保存地区・重要文化財・県指定有形文化財・市指定有形文化財・市指定史跡",
+      "location": "滋賀県東近江市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/134/"
+    },
+    {
+      "name": "旧彦根藩松原下屋敷（お浜御殿）庭園",
+      "kana": "きゅうひこねはんまつばらしもやしき(おはまごてん）ていえん",
+      "status": "名勝",
+      "location": "滋賀県彦根市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/136/"
+    },
+    {
+      "name": "玄宮楽々園",
+      "kana": "げんきゅうらくらくえん",
+      "status": "名勝",
+      "location": "滋賀県彦根市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/138/"
+    },
+    {
+      "name": "彦根城",
+      "kana": "ひこねじょう",
+      "status": "特別史跡・国宝・重要文化財",
+      "location": "滋賀県彦根市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/157/"
+    },
+    {
+      "name": "伊吹山西麓地域",
+      "kana": "いぶきやませいろくちいき",
+      "status": "史跡、天然記念物",
+      "location": "滋賀県米原市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/159/"
+    },
+    {
+      "name": "朝日豊年太鼓踊および伊吹山麓の太鼓踊と奉納神社",
+      "kana": "あさひほうねんたいこおどりおよびいぶきさんろくのたいこおどりとほうのうじんじゃ",
+      "status": "国選択無形民俗文化財\n県選択無形民俗文化財\n市指定無形民俗文化財",
+      "location": "滋賀県米原市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/161/"
+    },
+    {
+      "name": "醒井宿",
+      "kana": "さめがいしゅく",
+      "status": "天然記念物、登録有形文化財、市指定",
+      "location": "滋賀県米原市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/163/"
+    },
+    {
+      "name": "東草野の山村景観",
+      "kana": "ひがしくさののさんそんけいかん",
+      "status": "重要文化的景観",
+      "location": "滋賀県米原市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/165/"
+    },
+    {
+      "name": "竹生島",
+      "kana": "ちくぶしま",
+      "status": "名勝、史跡、国宝、重要文化財、県指定",
+      "location": "滋賀県長浜市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/167/"
+    },
+    {
+      "name": "菅浦の湖岸集落景観",
+      "kana": "すがうらのこがんしゅうらく",
+      "status": "重要文化的景観",
+      "location": "滋賀県長浜市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/169/"
+    },
+    {
+      "name": "芦浦観音寺",
+      "kana": "あしうらかんのんじ",
+      "status": "重要文化財、史跡",
+      "location": "滋賀県草津市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/171/"
+    },
+    {
+      "name": "草津のサンヤレ踊り(矢倉・下笠・片岡・長束・志那・吉田・志那中)",
+      "kana": "くさつのさんやれおどり（やぐら・しもがさ・かたおか・なつか・しな・よしだ・しななか）",
+      "status": "重要無形民俗文化財",
+      "location": "滋賀県草津市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/173/"
+    },
+    {
+      "name": "大庄屋諏訪家屋敷",
+      "kana": "",
+      "status": "市指定",
+      "location": "滋賀県守山市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/175/"
+    },
+    {
+      "name": "近江のケンケト祭り・長刀振りの鮒ずし切りの神事",
+      "kana": "おうみのけんけとまつり・なぎなたふりのふなずしきりのしんじ",
+      "status": "重要無形民俗文化財\n※重要無形民俗文化財「近江のケンケト祭り長刀振り」は「風流踊」として、ユネスコ無形文化財遺産の一つ\n滋賀県守山市",
+      "location": "滋賀県守山市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/177/"
+    },
+    {
+      "name": "慈眼寺",
+      "kana": "",
+      "status": "市指定",
+      "location": "滋賀県守山市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/179/"
+    },
+    {
+      "name": "守山の湧水とホタル",
+      "kana": "",
+      "status": "未指定",
+      "location": "滋賀県守山市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/181/"
+    },
+    {
+      "name": "兵主大社と八ケ崎神事",
+      "kana": "ひょうずたいしゃとやつがさきしんじ",
+      "status": "名勝、県指定",
+      "location": "滋賀県野洲市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1070/"
+    },
+    {
+      "name": "琵琶湖の伝統漁法（ヤナ・オイサデ・エリ漁）と食文化",
+      "kana": "",
+      "status": "未指定（伝統漁法）、県選択無形民俗（滋賀の食文化財）",
+      "location": "滋賀県大津市\n滋賀県彦根市\n滋賀県長浜市\n滋賀県近江八幡市\n滋賀県高島市\n滋賀県東近江市\n滋賀県米原市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/184/"
+    },
+    {
+      "name": "永源寺と奥永源寺の山村景観",
+      "kana": "えいげんじとおくえいげんじのさんそんけいかん",
+      "status": "重要文化財・史跡・県指定有形文化財・県指定民俗文化財・市名勝",
+      "location": "滋賀県東近江市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/6881/"
+    },
+    {
+      "name": "建部大社",
+      "kana": "たてべたいしゃ",
+      "status": "重要文化財",
+      "location": "滋賀県大津市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/6883/"
+    },
+    {
+      "name": "浮御堂（満月寺）",
+      "kana": "うきみどう（まんげつじ）",
+      "status": "重要文化財、登録有形文化財、国登録記念物（名勝地）",
+      "location": "滋賀県大津市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/6885/"
+    }
+  ]
 }
