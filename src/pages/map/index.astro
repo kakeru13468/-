@@ -1,0 +1,11 @@
+---
+import Base from '../../layouts/Base.astro';
+import JapanMap from '../../components/JapanMap.astro';
+import { heritages } from '../../lib/data';
+---
+<Base title="日本遺產地圖：依都道府縣查看" description={`在日本地圖上查看 ${heritages.length} 個日本遺產的分布，點選都道府縣即可列出當地的遺產。`} crumbs={[{ name: '遺產地圖' }]}>
+  <h1>日本遺產地圖</h1>
+  <p class="lead">點選都道府縣，查看當地有哪些日本遺產。</p>
+  <JapanMap />
+  <p class="small muted" style="margin-top:16px">地圖邊界：Natural Earth（public domain），本站簡化後繪製。</p>
+</Base>

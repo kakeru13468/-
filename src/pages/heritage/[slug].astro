@@ -41,6 +41,7 @@ const ld = {
         {h.questionCount > 0
           ? <a class="btn btn-primary" href={`/practice/?story=${h.id}`}>練習這個遺產（{h.questionCount} 題）</a>
           : <span class="tag">題目準備中</span>}
+        <a class="btn" href={`/map/?pref=${encodeURIComponent(h.prefectures[0])}`}>在地圖上看</a>
         <a class="btn" href={h.sourceUrl} target="_blank" rel="noopener">日本遺産ポータルサイト原頁 ↗</a>
       </div>
     </header>

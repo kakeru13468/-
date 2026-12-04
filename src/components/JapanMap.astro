@@ -1,0 +1,145 @@
+---
+// 建置時把都道府縣邊界投影成 SVG（不送地圖函式庫到瀏覽器），點選縣後用小段腳本顯示該縣的遺產。
+// 邊界資料：Natural Earth（public domain），以 mapshaper 簡化。
+import { geoMercator, geoPath } from 'd3-geo';
+import geo from '../../data/geo/japan-prefectures.json';
+import { heritages, prefZh, regionLabel } from '../lib/data';
+import { periodZh } from '../lib/regions';
+
+const W = 760, H = 760;
+// d3-geo 需要順時針的外環（與 RFC 7946 相反），在這裡反轉每個環
+const rewind = (g: any) => {
+  const rev = (poly: number[][][]) => poly.map((ring) => ring.slice().reverse());
+  if (g.type === 'Polygon') return { ...g, coordinates: rev(g.coordinates) };
+  if (g.type === 'MultiPolygon') return { ...g, coordinates: g.coordinates.map(rev) };
+  return g;
+};
+const feats = ((geo as any).features as any[]).map((f) => ({ ...f, geometry: rewind(f.geometry) }));
+const main = { type: 'FeatureCollection', features: feats.filter((f) => f.properties.ja !== '沖縄県') };
+const oki = { type: 'FeatureCollection', features: feats.filter((f) => f.properties.ja === '沖縄県') };
+const projMain = geoMercator().fitExtent([[150, 10], [W - 10, H - 10]], main as any);
+const projOki = geoMercator().fitExtent([[24, 40], [190, 200]], oki as any);
+const pathMain = geoPath(projMain);
+const pathOki = geoPath(projOki);
+
+const byPref: Record<string, typeof heritages> = {};
+for (const h of heritages) for (const p of h.prefectures) (byPref[p] ||= []).push(h);
+const max = Math.max(...Object.values(byPref).map((l) => l.length));
+const level = (n: number) => (n === 0 ? 0 : n >= 5 ? 4 : n >= 3 ? 3 : n === 2 ? 2 : 1);
+
+const shapes = feats.map((f) => {
+  const ja = f.properties.ja as string;
+  const isOki = ja === '沖縄県';
+  const p = isOki ? pathOki : pathMain;
+  const [cx, cy] = p.centroid(f);
+  return { ja, d: p(f) ?? '', n: byPref[ja]?.length ?? 0, cx, cy };
+});
+// 地圖點選用的輕量資料
+const data = Object.fromEntries(Object.entries(byPref).map(([p, list]) => [p, list.map((h) => ({
+  slug: h.slug, title: h.title, zh: h.zh?.title ?? '', year: h.year, periods: h.periods.map(periodZh).join('・'), q: h.questionCount,
+}))]));
+const { compact = false } = Astro.props as { compact?: boolean };
+---
+<div class:list={['jmap', { compact }]} data-map>
+  <figure class="jmap-figure">
+    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-labelledby="jmap-title">
+      <title id="jmap-title">日本遺產分布地圖：依都道府縣顯示遺產數量</title>
+      <rect x="16" y="32" width="182" height="176" rx="8" class="inset" />
+      <text x="26" y="52" class="inset-label">沖繩</text>
+      {shapes.map((s) => (
+        <path d={s.d} class={`pref l${level(s.n)}`} data-pref={s.ja} tabindex={s.n ? 0 : -1} role={s.n ? 'button' : undefined}
+          aria-label={`${prefZh(s.ja)}：${s.n} 個遺產`}>
+          <title>{prefZh(s.ja)}：{s.n} 個</title>
+        </path>
+      ))}
+      {!compact && shapes.filter((s) => s.n > 0).map((s) => (
+        <text x={s.cx} y={s.cy + 4} class="count" aria-hidden="true">{s.n}</text>
+      ))}
+    </svg>
+    <figcaption class="legend">
+      <span>遺產數</span>
+      <span class="sw l1"></span>1<span class="sw l2"></span>2<span class="sw l3"></span>3–4<span class="sw l4"></span>5+
+      <span class="muted">（跨縣的遺產在各縣都會計入）</span>
+    </figcaption>
+  </figure>
+  <aside class="jmap-panel" aria-live="polite">
+    <div data-empty>
+      <h2>點選地圖上的都道府縣</h2>
+      <p class="muted">顏色越深表示遺產越多，最多的縣有 {max} 個。也可以用 Tab 鍵移動、Enter 選取。</p>
+    </div>
+    <div data-result hidden>
+      <h2 data-title></h2>
+      <ul class="jmap-list" data-list></ul>
+    </div>
+  </aside>
+  <script type="application/json" data-map-json set:html={JSON.stringify(data)} />
+</div>
+
+<script>
+  const prefZh = (p: string) => p.replace(/県$/, '縣').replace('静岡', '靜岡').replace('広島', '廣島').replace('徳島', '德島').replace('鹿児島', '鹿兒島').replace('沖縄', '沖繩');
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+  for (const root of document.querySelectorAll<HTMLElement>('[data-map]')) {
+    const data = JSON.parse(root.querySelector('[data-map-json]')!.textContent || '{}');
+    const show = (pref: string) => {
+      const list = data[pref] || [];
+      if (!list.length) return;
+      root.querySelectorAll('.pref.on').forEach((e) => e.classList.remove('on'));
+      root.querySelectorAll(`.pref[data-pref="${pref}"]`).forEach((e) => e.classList.add('on'));
+      root.querySelector<HTMLElement>('[data-empty]')!.hidden = true;
+      root.querySelector<HTMLElement>('[data-result]')!.hidden = false;
+      root.querySelector('[data-title]')!.textContent = `${prefZh(pref)}（${list.length} 個）`;
+      root.querySelector('[data-list]')!.innerHTML = list.map((h: any) => `
+        <li><a href="/heritage/${h.slug}/">
+          <span class="h-num">#${h.slug}・${h.year} 年度</span>
+          <span class="h-title" lang="ja">${esc(h.title)}</span>
+          ${h.zh ? `<span class="h-zh">${esc(h.zh)}</span>` : ''}
+          <span class="h-meta">${esc(h.periods)}${h.q ? `・${h.q} 題` : ''}</span>
+        </a></li>`).join('');
+      if (matchMedia('(max-width: 860px)').matches) root.querySelector('.jmap-panel')!.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+    root.addEventListener('click', (e) => {
+      const t = (e.target as Element).closest('.pref') as SVGElement | null;
+      if (t) show(t.dataset.pref!);
+    });
+    root.addEventListener('keydown', (e) => {
+      const t = (e.target as Element).closest?.('.pref') as SVGElement | null;
+      if (t && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); show(t.dataset.pref!); }
+    });
+    const q = new URLSearchParams(location.search).get('pref');
+    if (q) show(q);
+  }
+</script>
+
+<style>
+  .jmap { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(280px, 1fr); gap: 24px; align-items: start; }
+  @media (max-width: 860px) { .jmap { grid-template-columns: 1fr; } }
+  .jmap-figure { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 8px; }
+  svg { display: block; width: 100%; height: auto; }
+  .pref { fill: var(--surface-2); stroke: var(--surface); stroke-width: .8; transition: fill .15s; }
+  .pref.l1 { fill: color-mix(in srgb, var(--accent) 22%, var(--surface)); }
+  .pref.l2 { fill: color-mix(in srgb, var(--accent) 42%, var(--surface)); }
+  .pref.l3 { fill: color-mix(in srgb, var(--accent) 64%, var(--surface)); }
+  .pref.l4 { fill: color-mix(in srgb, var(--accent) 88%, var(--surface)); }
+  .pref[role='button'] { cursor: pointer; }
+  .pref[role='button']:hover, .pref[role='button']:focus-visible { fill: var(--indigo); outline: none; }
+  .pref.on { fill: var(--indigo) !important; }
+  .count { font-size: 13px; font-weight: 700; text-anchor: middle; fill: var(--ink); pointer-events: none; paint-order: stroke; stroke: var(--surface); stroke-width: 3px; }
+  .inset { fill: none; stroke: var(--line); stroke-dasharray: 4 3; }
+  .inset-label { font-size: 12px; fill: var(--ink-3); }
+  .legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: .8rem; color: var(--ink-2); padding: 4px 8px 8px; }
+  .sw { display: inline-block; width: 14px; height: 14px; border-radius: 3px; margin-left: 6px; }
+  .sw.l1 { background: color-mix(in srgb, var(--accent) 22%, var(--surface)); }
+  .sw.l2 { background: color-mix(in srgb, var(--accent) 42%, var(--surface)); }
+  .sw.l3 { background: color-mix(in srgb, var(--accent) 64%, var(--surface)); }
+  .sw.l4 { background: color-mix(in srgb, var(--accent) 88%, var(--surface)); }
+  .jmap-panel { position: sticky; top: 76px; max-height: calc(100vh - 96px); overflow: auto; }
+  .jmap-panel h2 { margin-top: 0; font-size: 1.2rem; }
+  .jmap-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+  .jmap-list :global(a) { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--ink); }
+  .jmap-list :global(a:hover) { border-color: var(--accent); }
+  .jmap-list :global(.h-num) { font-size: .78rem; color: var(--accent); font-weight: 700; }
+  .jmap-list :global(.h-title) { font-weight: 700; line-height: 1.45; }
+  .jmap-list :global(.h-zh), .jmap-list :global(.h-meta) { font-size: .85rem; color: var(--ink-2); }
+  .compact .jmap-panel { display: none; }
+  .compact { grid-template-columns: 1fr; }
+</style>
