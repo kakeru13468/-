@@ -1,0 +1,449 @@
+{
+  "id": "story031",
+  "num": 31,
+  "title": "森に育まれ、森を育んだ人々の暮らしとこころ",
+  "subtitle": "～美林連なる造林発祥の地“吉野”～",
+  "themes": [
+    "森・木",
+    "祭礼",
+    "食文化・酒"
+  ],
+  "periods": [
+    "弥生",
+    "古墳",
+    "奈良"
+  ],
+  "prefectures": [
+    "奈良県"
+  ],
+  "sourceUrl": "https://japan-heritage.bunka.go.jp/ja/stories/story031/",
+  "fetchedAt": "2026-12-04",
+  "lead": "我が国造林発祥の地である奈良県吉野地域には、\n約500年にわたり培われた造林技術により育まれた\n重厚な深緑の絨毯の如き日本一の人工の森と、\n森に暮らす人々が神仏坐す地として守り続ける野趣溢れる天然の森が、\n訪れる人々を圧倒する景観で迎えてくれる。\nここに暮らす人々が、それらの森を長きに亘って育み、\n育まれる中で作り上げた食や暮らしの文化が今に伝わり、\n訪れる者はそれを体感して楽しむことができる。",
+  "sections": [
+    {
+      "heading": "天然の森から人工の森へ",
+      "text": "奈良県南部の吉野地域に古代から広がっていた豊かな天然の森は、我が国屈指の多雨地帯であり、湿潤であるために多様な植物が密生していた。それ故に、そこで育つ木々が大径になるには他の地域より時間を要して、細やかな年輪と強靱な性質を持っていた。中世までは、そのような森の木を伐採することは、山や森に坐す神仏を祭祀する金峯山寺（きんぷせんじ）などの寺社を造営する必要に迫られた時に限られ、伐採しても自然の回復を待つことが常であった。\n\n戦国期に至って、この地域の森と暮らしに大きな変化が訪れた。近畿各地で城郭や寺社の建築が増え、その用材として吉野の森林資源が注目されるようになった。それを効率的に運び出すために、蛇行する河川の岸壁を開削することで河川の流路改修が進められた。その結果、吉野の天然林は次々と伐採され、筏に組まれて運び出されていった。\n\nこのような流れの中で、伐採可能な天然林が徐々に減少したため、需要に応えるためには植林の必要に迫られるようになり、天然林が伐採されたあとに、建築材としてより価値の高い杉や桧が植えられるようになった。室町後期、川上村で初めて植林が行われたことが最古の記録であり、現に樹齢約400年の植林の森が川上村下多古（しもたこ）地区にある。\n\n江戸中期になると、江戸などの大都市で灘や伊丹の酒の需要が高まり、その輸送用の樽の材料として吉野地方の木材の需要が増え、海上輸送をはじめとする長期の輸送にも耐えうるよう更に品質を上げるために、植林、育林方法に工夫がなされるようになった。植林は、他の地域では1ha当たり3千本から4千本の植え付けが一般的だが、吉野地域では1ha当たり1万本の苗を植え付ける「密植(みっしょく)」という方法がとられた。その後は、「多間伐(たかんばつ)」という方法がとられ、成長が悪い木を除伐しながら、木の生長に合わせて間伐を何度も繰り返す作業を行う。\n\nそして、一般的には40年から50年とされている最終伐期を、吉野では80年から100年以上に引き延ばす「長伐期(ちょうばつき)」施業という独自の技術を創造した。その結果、木の外回りが真ん丸に近い真円で、まっすぐに育った木々は年輪幅がほぼ一定で密であるために強度が強く、色艶や香りの良い、どの地域の材よりも美しい杉桧の「吉野材」を生み出すこととなった。この優れた林業技術によって、この地域の山々には、等間隔に、且つ真っ直ぐに立ち並ぶ見事な人工の美林が作りあげられることとなった。"
+    },
+    {
+      "heading": "森に生きた人々のこころの証",
+      "text": "しかし、吉野の人々は全ての山々を人工林に変えることはしなかった。人々は、山々を神仏と仰ぎ、その頂は神仏の頭であり、稜線伝いの道は神仏を巡る修行の道として、その周辺の天然の森には手を着けることなく守り続けた。\n\n古代から人々は、神仏と仰ぐ森や山、そこから流れ出る水などの依り代として祠を設けて祀った。中には、平安時代以降、皇室や摂関家など貴顕の尊崇を受けることとなった吉野水分神社(よしのみくまりじんじゃ)や丹生川上神社(にうかわかみじんじゃ)、金峯山寺などように豪壮な寺社に発展したところもある。\n\nまた、人工林は、山の暮らしに富をもたらしてくれる有難い存在として、人々は山の神と仰ぎ、ささやかな祠を設けて、今もその祭事が各所で執り行われている。"
+    },
+    {
+      "heading": "森の資源を活かした生活文化",
+      "text": "吉野地方の多くは、急峻な地形が多く、宅地や田畑となる平地や緩斜面は極めて少なく、それ故に、石垣を積んで宅地や田畑を造り、あるいはまた、谷側を背にして斜面に張り付くような「吉野建(よしのだて)」と呼ばれる建築様式が形成された。\n\n吉野町や下市町を除く村部には大規模な集落は少なく、緩斜面を削平した宅地に建つ民家や吉野建の民家が集まる小集落が谷間や山の中腹に点在し、大抵は山仕事を生業としてきた。しかし、中には山や森などを神仏と仰ぐ修験者が修行する前進基地として、その山の入り口に当たる稜線伝いの吉野町吉野山地区や、河川伝いの狭隘な地域である天川村洞川(どろがわ)地区のように旅館や山修行の手伝いを生業とする民家が混在する集落も形成された。\n\nこれらの集落での生活に必要な道具は、自ずと森の木々を利用した物が多い。下市町の三宝(さんぼう)などに代表される曲物(まげもの)が室町中期から作られたほか、江戸中期からは全国に先駆けて、黒滝村などでは樽丸(たるまる)という樽の側板材が盛んに生産され、全国生産量の殆どを明治期に至るまで吉野地方が担っていた。明治初期からは、樽丸生産や製材の過程ででる端材を利用した割箸作りが下市町で考案され、吉野町や下市町などで割箸が盛んに生産されるようになり、これもまた全国生産量の殆どを担っていた。\n\n傾斜地や谷間に暮らすこの地域の人々は、米作に適さない土地柄であるが故に、森の恵みに食材を求め、あるいは環境に合う作物や加工食品をつくり、食生活を充たしてきた。また、保存効果や殺菌効果が高いとされる柿や朴（ほう）の葉などを利用した寿司を作る文化が形成されて、吉野川に沿った地域では柿の葉寿司、黒滝村・天川村・下市町などでは朴の葉寿司が今に伝わっている。下北山村や上北山村などは栃餅に代表される森の恵みに栄養源を求めることもあった。また、吉野地域で生産された葛は、「吉野葛」として料理に利用されるほか、葛湯、葛餅、葛菓子、葛きりなどの材料として全国にその名が知られる。\n\n造林発祥の地\"吉野\"で車を走らせれば、人工の常緑の森が、重厚で一糸乱れぬ装いで広がるかと思えば、天然の森の色形ともに変化に富む景観が現れる。この地域の二つの壮大な美林連なる景観の中で、人々はその造林技術と育み育まれた森への祈りを今に伝え、訪れる者はその森とともに暮らす生活を実感することができる。"
+    }
+  ],
+  "captions": [
+    "金峯山寺",
+    "樽丸制作",
+    "秘仏　金剛蔵王大権現\n～期間限定公開～"
+  ],
+  "culturalProperties": [
+    {
+      "name": "金峯山寺本堂",
+      "kana": "きんぷせんじほんどう",
+      "status": "国宝",
+      "location": "奈良県吉野町",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2121/"
+    },
+    {
+      "name": "本善寺",
+      "kana": "ほんぜんじ",
+      "status": "国登録",
+      "location": "奈良県吉野町",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2122/"
+    },
+    {
+      "name": "願行寺",
+      "kana": "",
+      "status": "町指定",
+      "location": "奈良県下市町",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2123/"
+    },
+    {
+      "name": "黒滝村旧役場庁舎",
+      "kana": "",
+      "status": "県指定",
+      "location": "奈良県黒滝村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2124/"
+    },
+    {
+      "name": "石仏",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県黒滝村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2125/"
+    },
+    {
+      "name": "みたらい渓谷",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県天川村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2126/"
+    },
+    {
+      "name": "洞川湧水群",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県天川村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2127/"
+    },
+    {
+      "name": "前鬼のトチノキ巨樹群",
+      "kana": "",
+      "status": "県天然記念物",
+      "location": "奈良県下北山村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2128/"
+    },
+    {
+      "name": "池神社と親子杉・夫婦杉",
+      "kana": "",
+      "status": "村天然記念物",
+      "location": "奈良県下北山村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2129/"
+    },
+    {
+      "name": "シシンラン群落",
+      "kana": "ししんらんぐんらく",
+      "status": "国天然記念物",
+      "location": "奈良県上北山村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2130/"
+    },
+    {
+      "name": "吉野川源流−水源地の森",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県川上村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2131/"
+    },
+    {
+      "name": "三之公川トガサワラ原生林",
+      "kana": "さんのこうがわとがさわらげんしりん",
+      "status": "国天然記念物",
+      "location": "奈良県川上村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2132/"
+    },
+    {
+      "name": "土倉翁屋敷跡",
+      "kana": "",
+      "status": "村指定（歴史記念物）",
+      "location": "奈良県川上村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2133/"
+    },
+    {
+      "name": "「土倉翁造林頌徳記念」岸壁碑文",
+      "kana": "",
+      "status": "村指定（歴史記念物）",
+      "location": "奈良県川上村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2134/"
+    },
+    {
+      "name": "下多古村有林",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県川上村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2135/"
+    },
+    {
+      "name": "吉野川の開削跡",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県吉野町\n奈良県川上村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2136/"
+    },
+    {
+      "name": "吉野の天然の森と人工林",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県吉野町\n奈良県下市町\n奈良県黒滝村\n奈良県天川村\n奈良県下北山村\n奈良県上北山村\n奈良県川上村\n奈良県東吉野村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2137/"
+    },
+    {
+      "name": "国栖奏",
+      "kana": "",
+      "status": "県無形民俗",
+      "location": "奈良県吉野町",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2138/"
+    },
+    {
+      "name": "龍門寺跡と龍門滝",
+      "kana": "",
+      "status": "県史跡",
+      "location": "奈良県吉野町",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2139/"
+    },
+    {
+      "name": "吉野水分神社",
+      "kana": "よしのみくまりじんじゃ",
+      "status": "重文",
+      "location": "奈良県吉野町",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2140/"
+    },
+    {
+      "name": "丹生の太鼓踊り",
+      "kana": "",
+      "status": "県無形民俗",
+      "location": "奈良県下市町",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2141/"
+    },
+    {
+      "name": "丹生川上神社下社",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県下市町",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2142/"
+    },
+    {
+      "name": "フロウの滝",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県黒滝村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2143/"
+    },
+    {
+      "name": "河分神社",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県黒滝村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2144/"
+    },
+    {
+      "name": "高算堂",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県黒滝村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2145/"
+    },
+    {
+      "name": "鳳閣寺",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県黒滝村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2146/"
+    },
+    {
+      "name": "天河大辯財天社",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県天川村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2147/"
+    },
+    {
+      "name": "大峰山寺",
+      "kana": "おおみねさんじ",
+      "status": "重文",
+      "location": "奈良県天川村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2148/"
+    },
+    {
+      "name": "龍泉寺",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県天川村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2149/"
+    },
+    {
+      "name": "栃尾観音堂",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県天川村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2150/"
+    },
+    {
+      "name": "河合の弓引き行事（八日薬師）",
+      "kana": "",
+      "status": "県無形民俗",
+      "location": "奈良県上北山村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2151/"
+    },
+    {
+      "name": "笙の窟・銅造不動明王像",
+      "kana": "しょうのいわや・どうぞうふどうみょうおうりつぞう",
+      "status": "史跡・県指定",
+      "location": "奈良県上北山村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2152/"
+    },
+    {
+      "name": "不洞窟鍾乳洞",
+      "kana": "",
+      "status": "県天然記念物",
+      "location": "奈良県川上村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2153/"
+    },
+    {
+      "name": "丹生川上神社上社",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県川上村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2154/"
+    },
+    {
+      "name": "七滝八壺",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県東吉野村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2155/"
+    },
+    {
+      "name": "丹生川上神社中社",
+      "kana": "",
+      "status": "村指定",
+      "location": "奈良県東吉野村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2156/"
+    },
+    {
+      "name": "木霊神社",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県東吉野村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2157/"
+    },
+    {
+      "name": "木津川の祈祷念仏",
+      "kana": "",
+      "status": "県無形民俗",
+      "location": "奈良県東吉野村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2158/"
+    },
+    {
+      "name": "高見山",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県東吉野村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2159/"
+    },
+    {
+      "name": "山の神の信仰",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県吉野町\n奈良県下市町\n奈良県黒滝村\n奈良県天川村\n奈良県下北山村\n奈良県上北山村\n奈良県川上村\n奈良県東吉野村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2160/"
+    },
+    {
+      "name": "吉野山の街並み",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県吉野町",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2161/"
+    },
+    {
+      "name": "洞川温泉街",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県天川村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2162/"
+    },
+    {
+      "name": "前鬼集落跡",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県下北山村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2163/"
+    },
+    {
+      "name": "吉野建",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県吉野町\n奈良県下市町\n奈良県黒滝村\n奈良県天川村\n奈良県下北山村\n奈良県上北山村\n奈良県川上村\n奈良県東吉野村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2164/"
+    },
+    {
+      "name": "吉野の手漉き和紙",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県吉野町",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2165/"
+    },
+    {
+      "name": "下市の三宝制作技術",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県下市町",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2166/"
+    },
+    {
+      "name": "下市の神酒の口制作技術",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県下市町",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2167/"
+    },
+    {
+      "name": "吉野の樽丸制作技術",
+      "kana": "よしののたるまるせいさくぎじゅつ",
+      "status": "国無形民俗",
+      "location": "奈良県吉野町\n奈良県下市町\n奈良県黒滝村\n奈良県天川村\n奈良県下北山村\n奈良県上北山村\n奈良県川上村\n奈良県東吉野村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2168/"
+    },
+    {
+      "name": "割箸制作技術",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県吉野町\n奈良県下市町\n奈良県黒滝村\n奈良県天川村\n奈良県下北山村\n奈良県上北山村\n奈良県川上村\n奈良県東吉野村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2169/"
+    },
+    {
+      "name": "陀羅尼助",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県吉野町\n奈良県天川村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2170/"
+    },
+    {
+      "name": "黒滝白きゅうり",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県黒滝村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2171/"
+    },
+    {
+      "name": "いもぼた",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県天川村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2172/"
+    },
+    {
+      "name": "朴の葉寿司",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県下市町\n奈良県黒滝村\n奈良県天川村\n奈良県東吉野村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2173/"
+    },
+    {
+      "name": "春まなのめはり寿司",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県下北山村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2174/"
+    },
+    {
+      "name": "栃餅",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県上北山村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2175/"
+    },
+    {
+      "name": "粽とでんがら",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県川上村\n奈良県東吉野村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2176/"
+    },
+    {
+      "name": "吉野葛",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県吉野町\n奈良県下市町\n奈良県黒滝村\n奈良県天川村\n奈良県下北山村\n奈良県上北山村\n奈良県川上村\n奈良県東吉野村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2177/"
+    },
+    {
+      "name": "柿の葉寿司",
+      "kana": "",
+      "status": "未指定",
+      "location": "奈良県吉野町\n奈良県下市町\n奈良県黒滝村\n奈良県天川村\n奈良県下北山村\n奈良県上北山村\n奈良県川上村\n奈良県東吉野村",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2178/"
+    }
+  ]
+}

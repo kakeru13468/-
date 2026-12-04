@@ -1,0 +1,10 @@
+---
+import Base from '../../layouts/Base.astro';
+import Quiz from '../../components/Quiz';
+import '../../styles/quiz.css';
+---
+<Base title="分項練習" description="依級別、遺產、地區挑選日本遺産検定練習題，不計時，答完立即看解答與出處。" crumbs={[{ name: '分項練習' }]}>
+  <h1>分項練習</h1>
+  <Quiz client:only="preact" mode="practice" />
+  <noscript><p class="notice">練習功能需要啟用 JavaScript。</p></noscript>
+</Base>

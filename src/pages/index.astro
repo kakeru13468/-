@@ -1,0 +1,64 @@
+---
+import Base from '../layouts/Base.astro';
+import { heritages, allQuestions } from '../lib/data';
+import { LEVELS, type Level } from '../lib/quiz';
+import { REGIONS } from '../lib/regions';
+
+const levels: Level[] = [3, 2, 1];
+const qByLevel = (l: Level) => allQuestions.filter((q) => q.levels.includes(l)).length;
+const ld = {
+  '@context': 'https://schema.org', '@type': 'WebSite', name: '日本遺產檢定練習站', url: Astro.site?.href, inLanguage: 'zh-Hant-TW',
+  description: '日本遺産検定 1・2・3 級的模擬考與分項練習，並整理 104 個日本遺產的中文介紹與各級考試重點。',
+};
+---
+<Base title="日本遺產檢定練習站" description="日本遺産検定 1・2・3 級模擬考與分項練習。依地區、年代、認定年度瀏覽 104 個日本遺產，附中文介紹與各級考試重點。" jsonLd={ld}>
+  <section class="hero">
+    <p class="eyebrow">日本遺産検定・非官方練習站</p>
+    <h1>用 104 個故事，<br />準備日本遺產檢定</h1>
+    <p class="lead">依 3級・2級・1級 的出題規則組成模擬考卷，60 分鐘計時、交卷後看詳解與出處。也可以依地區、年代、認定年度逐一認識每個日本遺產。</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="/exam/">開始模擬考</a>
+      <a class="btn" href="/heritage/">瀏覽 {heritages.length} 個遺產</a>
+    </div>
+  </section>
+
+  <h2>三個級別</h2>
+  <div class="grid grid-3">
+    {levels.map((l) => (
+      <a class="card level-card" href={`/levels/${l}/`}>
+        <div class="lv-head"><strong>{LEVELS[l].name}</strong><span class="stars" aria-label={`難度 ${LEVELS[l].stars}`}>{'★'.repeat(LEVELS[l].stars)}{'☆'.repeat(3 - LEVELS[l].stars)}</span></div>
+        <p class="muted small">{LEVELS[l].desc}</p>
+        <p class="small">{LEVELS[l].items} 題・{LEVELS[l].minutes} 分鐘・{LEVELS[l].pass} 分及格</p>
+        <p class="small muted">目前題庫 {qByLevel(l)} 題</p>
+      </a>
+    ))}
+  </div>
+
+  <h2>依地區瀏覽</h2>
+  <div class="regions">
+    {REGIONS.map((r) => (
+      <a class="region" href={`/heritage/?region=${r.key}`}>
+        <span>{r.zh}</span>
+        <small>{heritages.filter((h) => h.regions.includes(r.key)).length}</small>
+      </a>
+    ))}
+  </div>
+
+  <h2>什麼是日本遺產</h2>
+  <p>日本遺產（Japan Heritage）是日本文化廳自 2015 年度開始的認定制度。它把散布各地的有形、無形文化財，用扎根於當地歷史與風土的「故事（ストーリー）」串連起來，以整個地區為單位向國內外推廣。與世界遺產或文化財指定不同，它不以新增保護規範為目的，而是著重活用與觀光地方振興。</p>
+  <p><a href="/about/">本站的資料來源與版權說明 →</a></p>
+</Base>
+
+<style>
+  .hero { padding: 40px 0 16px; max-width: 760px; }
+  .eyebrow { color: var(--accent); font-weight: 700; letter-spacing: .08em; font-size: .9rem; margin: 0; }
+  .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+  .level-card { text-decoration: none; color: inherit; transition: border-color .15s, transform .15s; }
+  .level-card:hover { border-color: var(--accent); transform: translateY(-2px); color: inherit; }
+  .lv-head { display: flex; justify-content: space-between; align-items: center; font-size: 1.3rem; }
+  .level-card p { margin: .5em 0 0; }
+  .regions { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+  .region { display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); text-decoration: none; color: var(--ink); font-weight: 600; }
+  .region small { color: var(--ink-3); font-weight: 400; }
+  .region:hover { border-color: var(--indigo); }
+</style>

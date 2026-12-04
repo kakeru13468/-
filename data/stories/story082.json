@@ -1,0 +1,710 @@
+{
+  "id": "story082",
+  "num": 82,
+  "title": "薩摩の武士が生きた町",
+  "subtitle": "～武家屋敷群「麓」を歩く～",
+  "themes": [
+    "城",
+    "海・水辺",
+    "食文化・酒"
+  ],
+  "periods": [
+    "江戸"
+  ],
+  "prefectures": [
+    "鹿児島県"
+  ],
+  "sourceUrl": "https://japan-heritage.bunka.go.jp/ja/stories/story082/",
+  "fetchedAt": "2026-12-04",
+  "lead": "勇猛果敢な薩摩の武士を育んだ地，鹿児島。\nそこには，本城の鹿児島城跡や，県内各地の山城跡の周辺に配置された麓と呼ばれる外城の武家屋敷群が数多く残っています。\n麓は，防御に適した場所に作られ，門と玄関の間に生垣を配置する等，まるで城の中のように敵に備えた構造を持っていました。\nそこでは武士達が，心身を鍛え，農耕に従事し，平和な世にありながら武芸の鍛錬に励みました。\n鹿児島城跡や麓を歩けば，薩摩の武士達の往時の生き様が見えてきます。",
+  "sections": [
+    {
+      "heading": "【鹿児島県の中世山城跡】",
+      "text": "薩摩の武士というと，勇猛果敢なことで知られており，そのふるさとである鹿児島は，本城の鹿児島城や，中世以来の山城(やまじろ)の跡と，その周辺に配置された外城の武家屋敷群とが江戸時代を通じて残り，今も県内各地に数多く残っている全国で唯一の地域です。\n\n鹿児島の県土は，遠い昔に今の鹿児島湾から噴出した火砕流が堆積した，数10mから時には100mを超える厚さのシラスの台地から成っています。このため広い平野部は少なく，薩摩藩内の山城は，このシラス台地を利用して，その端に当たる場所に築かれています。\n\n山城は戦国時代までは日本中にありましたが，江戸幕府の命令で破壊され，一つの藩に一つの城という制度に変わりました。ところが薩摩藩では，破壊すると田畑に土が流れてくると幕府に言い訳し，山城を壊さなかったため，15mを超えるような空堀に囲まれて，武士達が戦時に籠る曲輪などがいくつも集まっている山城の跡が，県内各地に数多く残っています。\n\n実際は，いざという時の拠点として残していたとも言われ，山城では，鉄砲や弓などの軍事訓練が行われることもありました。"
+    },
+    {
+      "heading": "【薩摩藩独自の防御システム「外城制度」と麓】",
+      "text": "中世以来の守護大名であり，戦国時代末には九州全土を平定する勢いだった薩摩の島津氏は，豊臣秀吉の九州平定で敗れ，領地を大幅に削減されましたが，武士の数は減らしませんでした。このため，薩摩藩は他の藩より武士の割合が高くなり，全人口の４分の１程度を武士が占めていました。そこで，他の藩のように，本城である鹿児島城の城下に全ての武士を集住させることができず，独自の外城制度として，各地の山城の周辺に「麓」（武家屋敷群）をつくり，数十人から時には数千人を配置することにしました。\n\nこうして，各地に武士団の集住地が存在する，薩摩藩独自の制度が生まれたのです。麓は，シラス台地の端にある山城と近くを流れる川に挟まれた，防御に適した場所に多く作られ，その数は，江戸時代末の薩摩藩領内には120か所もありました。"
+    },
+    {
+      "heading": "【麓内の構造と特徴】",
+      "text": "麓の中心には，「仮屋」と呼ばれた役所や，私領の場合は領主の屋敷がありました。その周囲を「馬場」と呼ばれる何本かの広い道と，人が歩ける程度の狭い道とで町割され，その間に武家屋敷がそれぞれ隣接するように配置されました。\n\n馬場は，メインストリートであると同時に，武士達が馬術の鍛錬をする場所でした。道の両側の武家屋敷は，近くを流れる川から持ってきた玉石等で作られた石垣と，その上に設けられた高い生垣に囲まれており，屋敷内から攻撃しやすい造りです。\n\n屋敷内に入ろうとすると，門と玄関の間にも石垣や生垣があり，まっすぐには進めません。逆に主の部屋の縁側から顔を出すと，入口まで見通せて来訪者を確認できます。\n\nこれらは，全て侵入者に対する備えであり，麓はまるで，城の中のように敵に備えて作られていることがわかります。そのような中でも庭園の多くは，付近の山城などを借景として美しく造られており，山城と麓の一体化した景観を象徴しています。"
+    },
+    {
+      "heading": "【陸上・海上交通の要衝】",
+      "text": "国境にある出水麓には3,000人近い武士が配置され，近くの野間の関では，厳しい検問が行われました。鹿児島弁が他の地方の言葉と著しく異なることを利用して，幕府の隠密を見つけ出していたとも言われています。\n\n薩摩藩は，関ケ原の戦いでは敗れた西軍に属し，戦いのあと，藩内に臨戦態勢を敷きながら，幕府と交渉し，ようやく領地を安堵されたことから，幕府や隣接する藩への警戒感が強い藩だったのです。海上交通の要衝にある手打麓や志布志麓などには，交易船を取り締まる津口番所がありました。"
+    },
+    {
+      "heading": "【麓の武士達の暮らし】",
+      "text": "麓の子ども達は，郷中教育といって，集落ごとに年長者が年少者を教える集団教育の方法で育てられました。\n\nその教材として，戦国時代に加世田麓を治めた島津忠良が作った日新公いろは歌（古の道を聞きても唱へても我が行にせずばかひなし）などの人生訓が使われました。その精神は，今の鹿児島の教育にも受け継がれています。郷中教育では，相撲や剣術（示現流）など体を鍛える修練や詮議という解決策を皆で考えあう訓練が重んじられていました。\n\n幕府や他の藩の武士達が，平和な江戸時代に次第に官僚化し武芸を疎かにしていく一方で，麓の武士達は，地方行政を担う傍ら武芸の鍛錬にはげみ，他の麓との武芸の対抗戦を行うことで，更に磨きをかけました。\n\n禄高が低い武士達の多くは農耕に従事し生活しており，また，用水路や石橋の築造を行うこともあったため，普段から体を鍛えることになり，麓の武士達は，日本最強といわれる武士団となっていきました。\n\n幕末期，薩摩藩の軍事力の土台となったのが，麓の武士達でした。彼らが出陣する際には，普段，一緒に訓練している麓を中心とした「郷（外城）」という地区を単位とした部隊編成が行われています。\n\n薩摩藩の風土が生んだ麓，その麓で鍛錬していた藩内各地の武士達の活躍が，明治維新を成し遂げるための大きな力となり，我が国を近代化へと突き動かしていくのです。\n\nこのような薩摩の武士達も，豚骨料理やつけあげを肴に焼酎で「ダレヤメ（疲れを取るための晩酌の意）」をしたり，温泉で鍛えた体を癒したりしました。\n\n武士ならではの勇壮な祭りや農耕に従事した武士や領民を慰めるための祭りが伝えられ，武士達の信仰を集めた麓周辺の社寺等で奉納されています。農耕だけで生活できない武士が作った素朴な人形なども伝えられており，武士達の人間味あふれる側面を垣間見ることができます。\n\n鹿児島には，最強といわれる武士団を育んできた山城と麓を中心とした歴史的景観が，現在も大切に残されています。中世の山城跡と近世の武家屋敷群がコンパクトに体感できる独特な町並みを歩けば，どこを訪れても，往時の武士達の生き様をしのぶことができます。「ゆくさ，おじゃったもした （ようこそ，おいでくださいました） 鹿児島」"
+    }
+  ],
+  "captions": [],
+  "culturalProperties": [
+    {
+      "name": "鹿児島城跡（城山）",
+      "kana": "かごしまじょうあと（しろやま）",
+      "status": "国指定天然記念物及び史跡",
+      "location": "鹿児島県鹿児島市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4628/"
+    },
+    {
+      "name": "鹿児島城跡大手口跡",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県鹿児島市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4629/"
+    },
+    {
+      "name": "鹿児島城新照院口跡",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県鹿児島市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4630/"
+    },
+    {
+      "name": "鹿児島城岩崎口跡",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県鹿児島市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4631/"
+    },
+    {
+      "name": "鹿児島城本丸跡",
+      "kana": "",
+      "status": "県指定史跡",
+      "location": "鹿児島県鹿児島市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4632/"
+    },
+    {
+      "name": "鹿児島城二之丸跡",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県鹿児島市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4633/"
+    },
+    {
+      "name": "探勝園",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県鹿児島市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4634/"
+    },
+    {
+      "name": "照国神社",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県鹿児島市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4635/"
+    },
+    {
+      "name": "私学校跡石塀",
+      "kana": "",
+      "status": "県指定史跡",
+      "location": "鹿児島県鹿児島市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4636/"
+    },
+    {
+      "name": "天保年間鹿児島城下絵図",
+      "kana": "",
+      "status": "市指定有形文化財（歴史資料）",
+      "location": "鹿児島県鹿児島市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4637/"
+    },
+    {
+      "name": "喜入旧麓",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県鹿児島市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4638/"
+    },
+    {
+      "name": "給黎城跡",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県鹿児島市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4639/"
+    },
+    {
+      "name": "肝付家歴代墓地",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県鹿児島市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4640/"
+    },
+    {
+      "name": "南方神社",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県鹿児島市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4641/"
+    },
+    {
+      "name": "香梅ヶ渕",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県鹿児島市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4642/"
+    },
+    {
+      "name": "出水麓",
+      "kana": "いずみふもと",
+      "status": "国重伝建",
+      "location": "鹿児島県出水市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4643/"
+    },
+    {
+      "name": "城山(亀ヶ城・花見ヶ城)",
+      "kana": "",
+      "status": "市指定史跡",
+      "location": "鹿児島県出水市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4644/"
+    },
+    {
+      "name": "出水御仮屋門",
+      "kana": "いずみおかりやもん",
+      "status": "国重伝建、県指定有形(建造物)",
+      "location": "鹿児島県出水市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4645/"
+    },
+    {
+      "name": "旧税所家住宅",
+      "kana": "きゅうさいしょけじゅうたく",
+      "status": "国重伝建、市指定有形(建造物)",
+      "location": "鹿児島県出水市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4646/"
+    },
+    {
+      "name": "旧竹添家住宅",
+      "kana": "きゅうたけぞえけじゅうたく",
+      "status": "国重伝建、市指定有形(建造物)",
+      "location": "鹿児島県出水市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4647/"
+    },
+    {
+      "name": "野間の関跡",
+      "kana": "",
+      "status": "市指定史跡",
+      "location": "鹿児島県出水市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4648/"
+    },
+    {
+      "name": "出水の種子島楽",
+      "kana": "",
+      "status": "県指定無形(民俗)",
+      "location": "鹿児島県出水市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4649/"
+    },
+    {
+      "name": "湯川内温泉",
+      "kana": "",
+      "status": "未指定",
+      "location": "鹿児島県出水市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4650/"
+    },
+    {
+      "name": "出水麓歴史館収蔵資料",
+      "kana": "",
+      "status": "市指定有形(歴史資料)",
+      "location": "鹿児島県出水市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4651/"
+    },
+    {
+      "name": "垂水麓",
+      "kana": "",
+      "status": "未指定",
+      "location": "鹿児島県垂水市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4652/"
+    },
+    {
+      "name": "林之城跡",
+      "kana": "",
+      "status": "未指定",
+      "location": "鹿児島県垂水市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4653/"
+    },
+    {
+      "name": "お長屋",
+      "kana": "",
+      "status": "県指定有形文化財建造物",
+      "location": "鹿児島県垂水市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4654/"
+    },
+    {
+      "name": "垂水島津家墓所",
+      "kana": "",
+      "status": "未指定",
+      "location": "鹿児島県垂水市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4655/"
+    },
+    {
+      "name": "お殿加神社",
+      "kana": "",
+      "status": "未指定",
+      "location": "鹿児島県垂水市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4656/"
+    },
+    {
+      "name": "垂水人形",
+      "kana": "",
+      "status": "市指定有形文化財美術工芸品",
+      "location": "鹿児島県垂水市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4657/"
+    },
+    {
+      "name": "入来麓",
+      "kana": "いりきふもと",
+      "status": "国重要伝統的建造物群保存地区",
+      "location": "鹿児島県薩摩川内市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4658/"
+    },
+    {
+      "name": "清色城跡",
+      "kana": "きよしきじょうあと",
+      "status": "国指定史跡",
+      "location": "鹿児島県薩摩川内市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4659/"
+    },
+    {
+      "name": "旧増田家住宅",
+      "kana": "きゅうますだけじゅうたく",
+      "status": "国指定重要文化財",
+      "location": "鹿児島県薩摩川内市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4660/"
+    },
+    {
+      "name": "かやぶき門",
+      "kana": "",
+      "status": "市指定",
+      "location": "鹿児島県薩摩川内市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4661/"
+    },
+    {
+      "name": "元村諏訪神社の例祭に伴う芸能",
+      "kana": "",
+      "status": "市指定",
+      "location": "鹿児島県薩摩川内市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4662/"
+    },
+    {
+      "name": "入来温泉",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県薩摩川内市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4663/"
+    },
+    {
+      "name": "諏訪温泉",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県薩摩川内市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4664/"
+    },
+    {
+      "name": "入来郷土館収蔵資料",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県薩摩川内市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4665/"
+    },
+    {
+      "name": "里麓",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県薩摩川内市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4666/"
+    },
+    {
+      "name": "亀城跡",
+      "kana": "",
+      "status": "市指定",
+      "location": "鹿児島県薩摩川内市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4667/"
+    },
+    {
+      "name": "里の武者踊",
+      "kana": "",
+      "status": "市指定",
+      "location": "鹿児島県薩摩川内市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4668/"
+    },
+    {
+      "name": "手打麓",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県薩摩川内市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4669/"
+    },
+    {
+      "name": "津口番所跡",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県薩摩川内市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4670/"
+    },
+    {
+      "name": "武士踊",
+      "kana": "",
+      "status": "市指定",
+      "location": "鹿児島県薩摩川内市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4671/"
+    },
+    {
+      "name": "串木野麓",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県いちき串木野市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4672/"
+    },
+    {
+      "name": "串木野城跡",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県いちき串木野市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4673/"
+    },
+    {
+      "name": "地頭仮屋跡",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県いちき串木野市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4674/"
+    },
+    {
+      "name": "旧入来邸武家屋敷",
+      "kana": "",
+      "status": "市指定文化財",
+      "location": "鹿児島県いちき串木野市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4675/"
+    },
+    {
+      "name": "串木野金山",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県いちき串木野市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4676/"
+    },
+    {
+      "name": "加世田麓",
+      "kana": "かせだふもと",
+      "status": "国重伝建",
+      "location": "鹿児島県南さつま市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4677/"
+    },
+    {
+      "name": "旧鰺坂医院",
+      "kana": "きゅうあじさかいいん",
+      "status": "国登録有形",
+      "location": "鹿児島県南さつま市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4678/"
+    },
+    {
+      "name": "鮫島（健志）家住宅",
+      "kana": "さめしま（たけし）けじゅうたく",
+      "status": "国登録有形",
+      "location": "鹿児島県南さつま市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4679/"
+    },
+    {
+      "name": "鮫島博家住宅",
+      "kana": "さめしまひろしけじゅうたく",
+      "status": "国登録有形",
+      "location": "鹿児島県南さつま市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4680/"
+    },
+    {
+      "name": "旧鰺坂家住宅",
+      "kana": "きゅうあじさかけじゅうたく",
+      "status": "国登録有形",
+      "location": "鹿児島県南さつま市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4681/"
+    },
+    {
+      "name": "竹田神社",
+      "kana": "",
+      "status": "未指定",
+      "location": "鹿児島県南さつま市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4682/"
+    },
+    {
+      "name": "加世田の水車カラクリ",
+      "kana": "かせだのすいしゃからくり",
+      "status": "県有形民俗・国選択",
+      "location": "鹿児島県南さつま市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4683/"
+    },
+    {
+      "name": "士踊（二才踊，稚児踊）",
+      "kana": "",
+      "status": "県無形民俗",
+      "location": "鹿児島県南さつま市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4684/"
+    },
+    {
+      "name": "加世田鍛冶",
+      "kana": "",
+      "status": "未指定",
+      "location": "鹿児島県南さつま市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4685/"
+    },
+    {
+      "name": "志布志麓",
+      "kana": "",
+      "status": "未指定",
+      "location": "鹿児島県志布志市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4686/"
+    },
+    {
+      "name": "志布志城跡",
+      "kana": "しぶしじょうあと",
+      "status": "国指定史跡",
+      "location": "鹿児島県志布志市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4687/"
+    },
+    {
+      "name": "地頭仮屋跡",
+      "kana": "",
+      "status": "市指定史跡",
+      "location": "鹿児島県志布志市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4688/"
+    },
+    {
+      "name": "志布志麓庭園（天水氏庭園）",
+      "kana": "しぶしふもとていえん（あまみずしていえん）",
+      "status": "国指定名勝",
+      "location": "鹿児島県志布志市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4689/"
+    },
+    {
+      "name": "志布志麓庭園（福山氏庭園）",
+      "kana": "しぶしふもとていえん（ふくやましていえん）",
+      "status": "国指定名勝",
+      "location": "鹿児島県志布志市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4690/"
+    },
+    {
+      "name": "志布志麓庭園（平山氏庭園）",
+      "kana": "しぶしふもとていえん（ひらやましていえん）",
+      "status": "国指定名勝",
+      "location": "鹿児島県志布志市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4691/"
+    },
+    {
+      "name": "清水氏庭園",
+      "kana": "きよみずしていえん",
+      "status": "国登録",
+      "location": "鹿児島県志布志市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4692/"
+    },
+    {
+      "name": "鳥濱氏庭園",
+      "kana": "とりはましていえん",
+      "status": "国登録",
+      "location": "鹿児島県志布志市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4693/"
+    },
+    {
+      "name": "津口番所跡",
+      "kana": "",
+      "status": "市指定史跡",
+      "location": "鹿児島県志布志市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4694/"
+    },
+    {
+      "name": "宝満寺跡",
+      "kana": "",
+      "status": "県指定史跡",
+      "location": "鹿児島県志布志市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4695/"
+    },
+    {
+      "name": "大慈寺",
+      "kana": "",
+      "status": "未指定",
+      "location": "鹿児島県志布志市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4696/"
+    },
+    {
+      "name": "知覧麓",
+      "kana": "ちらんふもと",
+      "status": "国選定",
+      "location": "鹿児島県南九州市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4697/"
+    },
+    {
+      "name": "知覧城跡",
+      "kana": "ちらんじょうあと",
+      "status": "国指定",
+      "location": "鹿児島県南九州市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4698/"
+    },
+    {
+      "name": "亀甲城跡",
+      "kana": "",
+      "status": "市指定",
+      "location": "鹿児島県南九州市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4699/"
+    },
+    {
+      "name": "旧高城邸と高城庵",
+      "kana": "",
+      "status": "未指定",
+      "location": "鹿児島県南九州市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4700/"
+    },
+    {
+      "name": "知覧型二ツ家民家",
+      "kana": "",
+      "status": "市指定",
+      "location": "鹿児島県南九州市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4701/"
+    },
+    {
+      "name": "知覧麓庭園",
+      "kana": "ちらんふもとていえん",
+      "status": "国指定",
+      "location": "鹿児島県南九州市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4702/"
+    },
+    {
+      "name": "知覧武家屋敷の茶生垣",
+      "kana": "ちらんぶけやしきのちゃいけがき",
+      "status": "国選定（環境物件）",
+      "location": "鹿児島県南九州市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4703/"
+    },
+    {
+      "name": "知覧麓のメインストリート（本馬場通り）のかぎ型の通りと石敢當",
+      "kana": "ちらんふもとのめいんすとりーと（ほんばばどおり）のかぎがたとおりとせっかんとう",
+      "status": "国選定",
+      "location": "鹿児島県南九州市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4704/"
+    },
+    {
+      "name": "銀杏の巨木",
+      "kana": "",
+      "status": "未指定",
+      "location": "鹿児島県南九州市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4705/"
+    },
+    {
+      "name": "島津墓地",
+      "kana": "",
+      "status": "市指定",
+      "location": "鹿児島県南九州市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4706/"
+    },
+    {
+      "name": "豊玉姫神社と水車からくり",
+      "kana": "とよたまひめじんじゃとすいしゃからくり",
+      "status": "国選択",
+      "location": "鹿児島県南九州市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4707/"
+    },
+    {
+      "name": "豊玉姫陵",
+      "kana": "",
+      "status": "未指定",
+      "location": "鹿児島県南九州市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4708/"
+    },
+    {
+      "name": "知覧傘提灯",
+      "kana": "",
+      "status": "未指定",
+      "location": "鹿児島県南九州市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4709/"
+    },
+    {
+      "name": "矢櫃橋",
+      "kana": "",
+      "status": "市指定",
+      "location": "鹿児島県南九州市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4710/"
+    },
+    {
+      "name": "ミュージアム知覧収蔵資料",
+      "kana": "",
+      "status": "市指定・未指定",
+      "location": "鹿児島県南九州市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4711/"
+    },
+    {
+      "name": "蒲生麓",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県姶良市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4712/"
+    },
+    {
+      "name": "蒲生城跡",
+      "kana": "",
+      "status": "市指定史跡",
+      "location": "鹿児島県姶良市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4713/"
+    },
+    {
+      "name": "蒲生御仮屋門",
+      "kana": "",
+      "status": "県指定有形文化財（建造物）",
+      "location": "鹿児島県姶良市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4714/"
+    },
+    {
+      "name": "御仮屋犬槙（一ツ葉）",
+      "kana": "",
+      "status": "市指定天然記念物",
+      "location": "鹿児島県姶良市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4715/"
+    },
+    {
+      "name": "蒲生八幡神社",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県姶良市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4716/"
+    },
+    {
+      "name": "蒲生のクス",
+      "kana": "かもうのくす",
+      "status": "国指定特別天然記念物",
+      "location": "鹿児島県姶良市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4717/"
+    },
+    {
+      "name": "太鼓踊り",
+      "kana": "",
+      "status": "市指定無形民俗文化財",
+      "location": "鹿児島県姶良市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4718/"
+    },
+    {
+      "name": "蒲生の紙漉き",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県姶良市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4719/"
+    },
+    {
+      "name": "掛橋坂",
+      "kana": "",
+      "status": "県指定史跡",
+      "location": "鹿児島県姶良市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4720/"
+    },
+    {
+      "name": "芋焼酎",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県鹿児島市\n鹿児島県出水市\n鹿児島県垂水市\n鹿児島県薩摩川内市\n鹿児島県いちき串木野市\n鹿児島県南さつま市\n鹿児島県志布志市\n鹿児島県南九州市\n鹿児島県姶良市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4721/"
+    },
+    {
+      "name": "さつま揚げ",
+      "kana": "",
+      "status": "",
+      "location": "鹿児島県鹿児島市\n鹿児島県出水市\n鹿児島県垂水市\n鹿児島県薩摩川内市\n鹿児島県いちき串木野市\n鹿児島県南さつま市\n鹿児島県志布志市\n鹿児島県南九州市\n鹿児島県姶良市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/4722/"
+    }
+  ]
+}

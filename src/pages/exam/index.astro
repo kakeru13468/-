@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import { LEVELS, type Level } from '../../lib/quiz';
+import { allQuestions } from '../../lib/data';
+const levels: Level[] = [3, 2, 1];
+---
+<Base title="模擬考：3級・2級・1級" description="依日本遺産検定各級規則組卷的線上模擬考，60 分鐘計時，交卷後看詳解與出處。" crumbs={[{ name: '模擬考' }]}>
+  <h1>模擬考</h1>
+  <p class="lead">選擇級別開始。題目依各級出題規則隨機組卷，每次都不一樣。</p>
+  <div class="grid grid-3">
+    {levels.map((l) => (
+      <a class="card" href={`/exam/${l}/`} style="text-decoration:none;color:inherit">
+        <h2 style="margin-top:0">{LEVELS[l].name} <span class="stars">{'★'.repeat(LEVELS[l].stars)}{'☆'.repeat(3 - LEVELS[l].stars)}</span></h2>
+        <p class="small muted">{LEVELS[l].desc}</p>
+        <p class="small">{LEVELS[l].items} 題・{LEVELS[l].minutes} 分鐘・{LEVELS[l].pass} 分合格・題庫 {allQuestions.filter((q) => q.levels.includes(l)).length} 題</p>
+      </a>
+    ))}
+  </div>
+</Base>

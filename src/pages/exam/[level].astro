@@ -1,0 +1,16 @@
+---
+import Base from '../../layouts/Base.astro';
+import Quiz from '../../components/Quiz';
+import { LEVELS, type Level } from '../../lib/quiz';
+import '../../styles/quiz.css';
+export function getStaticPaths() {
+  return ([3, 2, 1] as Level[]).map((l) => ({ params: { level: String(l) }, props: { level: l } }));
+}
+const { level } = Astro.props as { level: Level };
+const L = LEVELS[level];
+---
+<Base title={`${L.name}模擬考`} description={`日本遺産検定${L.name}線上模擬考：${L.items} 題、${L.minutes} 分鐘、${L.pass} 分合格。${L.desc}`} crumbs={[{ name: '模擬考', href: '/exam/' }, { name: L.name }]}>
+  <h1>{L.name}模擬考</h1>
+  <Quiz client:only="preact" mode="exam" level={level} />
+  <noscript><p class="notice">模擬考需要啟用 JavaScript。</p></noscript>
+</Base>

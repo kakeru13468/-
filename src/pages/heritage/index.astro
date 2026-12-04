@@ -1,0 +1,39 @@
+---
+import Base from '../../layouts/Base.astro';
+import HeritageExplorer from '../../components/HeritageExplorer';
+import { heritageIndex, heritages } from '../../lib/data';
+
+const ld = {
+  '@context': 'https://schema.org', '@type': 'ItemList', name: '日本遺產 104 個故事一覽',
+  numberOfItems: heritages.length,
+  itemListElement: heritages.map((h, i) => ({
+    '@type': 'ListItem', position: i + 1, name: h.title, url: new URL(`/heritage/${h.slug}/`, Astro.site).href,
+  })),
+};
+---
+<Base
+  title="日本遺產總覽：104 個故事"
+  description={`日本遺產全部 ${heritages.length} 個故事一覽，可依地區、年代、主題、認定年度篩選與排序，並查看中文介紹與檢定考試重點。`}
+  crumbs={[{ name: '遺產總覽' }]}
+  jsonLd={ld}
+>
+  <h1>日本遺產總覽</h1>
+  <p class="lead">目前共 {heritages.length} 個日本遺產故事。可以依地區、年代、認定年度排序，點進去看中文介紹與各級考試重點。</p>
+  <HeritageExplorer client:load items={heritageIndex} />
+</Base>
+
+<style is:global>
+  .filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; padding: 16px; margin: 20px 0 8px; }
+  .filters label { display: flex; flex-direction: column; gap: 4px; font-size: .85rem; color: var(--ink-2); }
+  .filters .f-q { grid-column: 1 / -1; }
+  .filters input, .filters select { font: inherit; font-size: 1rem; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; min-height: 44px; }
+  .count { color: var(--ink-2); display: flex; gap: 12px; align-items: center; }
+  .linkish { background: none; border: 0; color: var(--indigo); text-decoration: underline; cursor: pointer; font: inherit; padding: 0; }
+  .h-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; }
+  .h-card { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; color: var(--ink); transition: border-color .15s, transform .15s; }
+  .h-card:hover { border-color: var(--accent); transform: translateY(-2px); color: var(--ink); }
+  .h-num { font-size: .8rem; color: var(--accent); font-weight: 700; letter-spacing: .05em; }
+  .h-title { font-weight: 700; font-size: 1.05rem; line-height: 1.45; }
+  .h-zh { color: var(--ink-2); font-size: .92rem; }
+  .h-meta { display: flex; justify-content: space-between; gap: 8px; color: var(--ink-3); font-size: .82rem; margin-top: auto; }
+</style>

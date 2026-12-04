@@ -1,0 +1,13 @@
+---
+import Base from '../../layouts/Base.astro';
+import Quiz from '../../components/Quiz';
+import History from '../../components/History';
+import '../../styles/quiz.css';
+---
+<Base title="錯題本與學習紀錄" description="複習答錯的日本遺産検定練習題，查看模擬考紀錄，並可匯出／匯入學習紀錄。" crumbs={[{ name: '錯題本' }]} noindex>
+  <h1>錯題本</h1>
+  <p class="muted small">紀錄只存在這個瀏覽器裡。換裝置或清除瀏覽資料前，請先匯出備份。</p>
+  <Quiz client:only="preact" mode="review" />
+  <h2>學習紀錄</h2>
+  <History client:only="preact" />
+</Base>

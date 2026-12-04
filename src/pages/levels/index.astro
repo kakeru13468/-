@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+import { LEVELS, type Level } from '../../lib/quiz';
+import { GUIDE } from '../../lib/levelGuide';
+const levels: Level[] = [3, 2, 1];
+---
+<Base title="各級考試重點與出題範圍" description="日本遺産検定 3級・2級・1級的出題範圍、題數、時間、合格分數、報考資格與準備重點整理。" crumbs={[{ name: '各級重點' }]}>
+  <h1>各級考試重點</h1>
+  <p class="lead">三個級別的範圍、題型與準備方式。規則整理自日本遺産検定官網，報名前請以<a href="https://nihonisankentei.com/" target="_blank" rel="noopener">官網</a>最新公告為準。</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th></th>{levels.map((l) => <th>{LEVELS[l].name}</th>)}</tr></thead>
+      <tbody>
+        <tr><th>難度</th>{levels.map((l) => <td class="stars">{'★'.repeat(LEVELS[l].stars)}{'☆'.repeat(3 - LEVELS[l].stars)}</td>)}</tr>
+        <tr><th>題數</th>{levels.map((l) => <td>{LEVELS[l].items} 題</td>)}</tr>
+        <tr><th>時間</th>{levels.map((l) => <td>{LEVELS[l].minutes} 分鐘</td>)}</tr>
+        <tr><th>合格</th>{levels.map((l) => <td>{LEVELS[l].pass} 分以上</td>)}</tr>
+        <tr><th>報考資格</th>{levels.map((l) => <td>{GUIDE[l].eligibility}</td>)}</tr>
+        <tr><th>報名費</th>{levels.map((l) => <td>{GUIDE[l].fee}</td>)}</tr>
+        <tr><th>範圍</th>{levels.map((l) => <td>{LEVELS[l].desc}</td>)}</tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="grid grid-3" style="margin-top:24px">
+    {levels.map((l) => <a class="btn" href={`/levels/${l}/`}>{LEVELS[l].name}詳細重點 →</a>)}
+  </div>
+</Base>

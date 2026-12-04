@@ -1,0 +1,64 @@
+---
+import Base from '../../layouts/Base.astro';
+import { LEVELS, type Level } from '../../lib/quiz';
+import { GUIDE, SYSTEM_FACTS } from '../../lib/levelGuide';
+import { heritages, allQuestions } from '../../lib/data';
+
+export function getStaticPaths() {
+  return ([3, 2, 1] as Level[]).map((l) => ({ params: { level: String(l) }, props: { level: l } }));
+}
+const { level } = Astro.props as { level: Level };
+const L = LEVELS[level];
+const g = GUIDE[level];
+const key = level === 3 ? 'points' : level === 2 ? 'points2' : 'points1';
+const withPoints = heritages.filter((h) => h.zh?.[key]?.length);
+const qn = allQuestions.filter((q) => q.levels.includes(level)).length;
+const faq = {
+  '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: [
+    { '@type': 'Question', name: `日本遺産検定${L.name}考幾題？考多久？`, acceptedAnswer: { '@type': 'Answer', text: `${L.items} 題，${L.minutes} 分鐘，滿分 100 分，${L.pass} 分以上合格。` } },
+    { '@type': 'Question', name: `日本遺産検定${L.name}的出題範圍是什麼？`, acceptedAnswer: { '@type': 'Answer', text: g.scope.join('') } },
+    { '@type': 'Question', name: `誰可以報考${L.name}？`, acceptedAnswer: { '@type': 'Answer', text: g.eligibility } },
+  ],
+};
+---
+<Base title={`日本遺産検定${L.name}：出題範圍與準備重點`} description={`日本遺産検定${L.name}：${L.items} 題、${L.minutes} 分鐘、${L.pass} 分合格。${L.desc}`} crumbs={[{ name: '各級重點', href: '/levels/' }, { name: L.name }]} jsonLd={faq}>
+  <h1>日本遺産検定 {L.name} <span class="stars" aria-label={`難度 ${L.stars}`}>{'★'.repeat(L.stars)}{'☆'.repeat(3 - L.stars)}</span></h1>
+  <p class="lead">{L.desc}</p>
+  <div class="actions">
+    <a class="btn btn-primary" href={`/exam/${level}/`}>開始{L.name}模擬考</a>
+    <a class="btn" href={`/practice/?level=${level}`}>分項練習（{qn} 題）</a>
+  </div>
+
+  <h2>出題範圍</h2>
+  <ul>{g.scope.map((s) => <li>{s}</li>)}</ul>
+  <h2>題型與合格標準</h2>
+  <ul>{g.format.map((s) => <li>{s}</li>)}</ul>
+  <p class="small muted">報考資格：{g.eligibility}　報名費：{g.fee}　考期：{g.schedule}</p>
+  <h2>準備重點</h2>
+  <ol>{g.tips.map((s) => <li>{s}</li>)}</ol>
+
+  {level === 1 && (<>
+    <h2>日本遺產制度要點</h2>
+    <ul>{SYSTEM_FACTS.map((s) => <li>{s}</li>)}</ul>
+  </>)}
+
+  <h2>各遺產重點（{withPoints.length} / {heritages.length}）</h2>
+  {withPoints.length === 0 && <p class="notice">各遺產的重點整理陸續增加中。</p>}
+  <div class="grid points">
+    {withPoints.map((h) => (
+      <div class="card">
+        <h3><a href={`/heritage/${h.slug}/`}>#{h.slug} <span lang="ja">{h.title}</span></a></h3>
+        <p class="small muted">{h.zh!.title}</p>
+        <ul>{(h.zh as any)[key].map((p: string) => <li>{p}</li>)}</ul>
+      </div>
+    ))}
+  </div>
+</Base>
+<style>
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .points { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+  .points h3 { margin-top: 0; font-size: 1rem; }
+  .points ul { padding-left: 1.2em; margin: 0; }
+  li { margin: .3em 0; }
+</style>

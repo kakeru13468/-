@@ -1,0 +1,877 @@
+{
+  "id": "story035",
+  "num": 35,
+  "title": "鎮守府　横須賀・呉・佐世保・舞鶴",
+  "subtitle": "～日本近代化の躍動を体感できるまち～",
+  "themes": [
+    "海・水辺",
+    "食文化・酒",
+    "鉱石・鉱物"
+  ],
+  "periods": [
+    "平安",
+    "鎌倉",
+    "室町",
+    "安土",
+    "江戸"
+  ],
+  "prefectures": [
+    "神奈川県",
+    "京都府",
+    "広島県",
+    "長崎県"
+  ],
+  "sourceUrl": "https://japan-heritage.bunka.go.jp/ja/stories/story035/",
+  "fetchedAt": "2026-12-04",
+  "lead": "明治期の日本は、\n近代国家として西欧列強に渡り合うための海防力を備えることが急務であった。\nこのため、国家プロジェクトにより天然の良港を四つ選び軍港を築いた。\n静かな農漁村に人と先端技術を集積し、\n海軍諸機関と共に水道、鉄道などのインフラが急速に整備され、\n日本の近代化を推し進めた四つの軍港都市が誕生した。\n百年を超えた今もなお現役で稼働する施設も多く、\n躍動した往時の姿を残す旧軍港四市は、\nどこか懐かしくも逞しく、今も訪れる人々を惹きつけてやまない。",
+  "sections": [
+    {
+      "heading": "四市の地勢と軍港の設置",
+      "text": "富国強兵、これは明治新政府が近代国家を建設するために掲げたスローガンの一つで、その強兵の一翼を担ったのが海軍です。明治政府は西欧列強と対等に渡り合うために、艦艇の配備を進めるとともに、明治17年（1884年）、横須賀に鎮守府を置いた後、同22年に呉と佐世保、同34年に舞鶴で鎮守府を開庁し、島国日本の周辺海域を分割して管轄する海の防衛体制を確立しました。\n\nこの鎮守府とは軍港に置かれた海軍の本拠地であり、各海軍区を防備し、海軍工廠こうしょう（艦艇の建造・修理、兵器の製造）や海軍病院、軍港水道等、多くの施設の運営・監督を行いました。また、艦艇部隊の統率には鎮守府司令長官があたりました。\n\n四つの軍港は、急峻な山に囲まれ、外敵の侵入を拒む湾口、艦艇の航行・停泊が自在にできる湾内、水深の深い穏やかな入江など、厳しい地勢条件を満たして選定されました。軍港の建設から100年以上が経過し、艦艇こそ現代のものに変わりましたが、港のドックや埠頭、林立するクレーン、その界隈に建ち並ぶれんが倉庫、港に集まる鉄道・水道・通信施設、港から広がるまち並み、港を守る丘の上の要塞跡など、軍港を中心とする特有の景観は今ではすっかりそれぞれのまちの顔になっています。"
+    },
+    {
+      "heading": "日本の近代技術を結集し、その技術を育んだ軍港",
+      "text": "海軍には常に最先端の工業技術や設備が投入されましたが、それを吸収し広く伝え、次の世代へと受け継ぐ力も必要でした。こうした技術力を推進する姿勢は、横須賀海軍工廠の前身となる横須賀製鉄所にそのルーツが見られます。フランスの技術指導により西欧から最新の造船機器を導入し、鉄製部品から建築用れんがに至るまで必要なものは全て同製鉄所で生産する体制を短期間に整えました。それとともに、技術教育学校「黌舎（こうしゃ）」を開校し、日本人の技術力の向上を図りました。\nこの技術力の向上を現在に伝えるものに横須賀製鉄所・同造船所のドックがあります。1号ドック（日本最古の石造ドック）はフランス人による建設ですが、3号（現2号）ドックは黌舎で学んだ技術者が日本人として初めて建設しました。横須賀で培われた技術は呉へ、呉から佐世保・舞鶴へ、さらには民間企業へと移転を繰り返す中で飛躍的な発展を遂げ、呉における職工教習所、技手（ぎて）養成所などの人材育成の充実にもつながっていきます。海軍から生まれた近代造船技術は、横須賀での軍艦清輝（897t）建造に始まり、わずか60年余りの間に呉における世界最大の戦艦大和（65,000t）の建造に至り、その集大成を迎えます。\nまた、今でこそ鉄筋コンクリート造は一般的な建築工法ですが、明治後期にはれんが造に代わる最新の技術として迎えられました。建築物としては佐世保海軍工廠賄所（まかないじょ）・汽罐室（きかんしつ）が始まりですが、明治41年に完成した横須賀の走水（はしりみず）水源地浄水池が、現存最古級の建築としてその初期の技術を伝えます。さらに、大正11年に完成した佐世保の針尾送信所（高さ136ｍの塔3基）は、他に類を見ない日本最大の通信塔として、その技術の到達点と言えます。"
+    },
+    {
+      "heading": "軍港都市の形成とその特徴",
+      "text": "四市はもともと半農半漁の静かな寒村でした｡ここに国の関与のもと、最新の技術と巨額の予算が短期間に集中的に投入され、急速かつ計画的に軍港都市づくりが進められました。この点に軍港都市の形成上の大きな特徴と独自性があります。\n\n中でも、四市の水道が軍港水道として発達し、その後市民に供給された歴史が特筆されます。横須賀では走水と半原はんばらの2系統の水道があり、後者は神奈川県北部の相模川支流から高低差70mを利用して53kmを自然流下させる無類の通水システムで、10年の歳月をかけ大正10年に完成しました。\n\nまた、呉では、鎮守府開庁の翌年には全国で3番目の早さで近代的な水道施設を開設し、大正7年には長さ97m、高さ25mの当時東洋一の規模を誇った本庄水源地堰堤水道施設が完成しました。重厚で壮大な規模の水道施設の建設は、艦艇への給水や工業用水として、どれほど水は重要であったかを証明しており、軍港への水の安定供給が実現したことで市民生活へも潤いを与えることになりました。\n\nまた、陸上交通の整備にも特徴があります。四市は海路の利便性とは裏腹に陸路には難があったため、鎮守府開庁に伴い幾多のトンネルや鉄橋を建設して鉄道を敷設しました。これにより人と物資の輸送を促してまちの発展を加速させました。全国からの急激な人口流入も四市共通の現象で、鎮守府に通じる幹線道路を中心に、機能的で発展性のある碁盤目状の市街地を形成しました。その結果、佐世保では鎮守府開庁前3千8百人程の人口が、約20年で13倍の5万人を超えるほどの人口増加に対応できました。\nこのように水道・鉄道・市街地等の都市基盤の整備は、市民の生活を支え、軍港都市をつくっていきました。明治12年から同38年まで刊行された横須賀明細弌覧図いちらんずなどの絵図は、軍港の発展と共にまちが広がっていく様子をいきいきと描いています。また、舞鶴では、碁盤目状の市街地の街路に、当時活躍した八島、敷島、三笠など大小33の艦艇名を名付けました。明治35年の命名以来、軍港都市としての自信と誇りが伺えます。\n\n軍港がまちにもたらしたものは、先端技術や都市基盤の整備ばかりでなく海軍由来の食文化もあります。明治41年に舞鶴海兵団が発行した『海軍割烹術参考書』には100種類以上もの洋食の詳細なレシピが掲載されています。カレーや肉じゃがなどは、海軍が脚気予防として採用した洋食を日本人の口に馴染むように改良したものでした。\n\n近代日本の海防の要として共に歩んだ横須賀・呉・佐世保・舞鶴の四市。西欧の先端技術を導入し、その技術を伝え、さらに新たな技術を創り出し、技術力を高め合うことで日本の近代化を推し進めました。軍港建設により一躍、近代都市へと変貌を遂げた証となる石・れんが・鉄・コンクリートの数多くの軍港関連遺産の中には、現在でも稼働する施設が多くあり、当時の技術水準の高さを伺い知ることができます。\n\n軍港そして鎮守府が置かれたまちの歴史を共有し、その歴史を体感できるのは日本の中でこの４か所だけです。どこか懐かしくも逞しい往時の姿を残しつつ、日本の近代化に向けて躍動した軍港都市は、訪れる人々を惹きつけてやまないでしょう。"
+    }
+  ],
+  "captions": [
+    "海上自衛隊呉地方総監部第一庁舎\n（旧呉鎮守府庁舎）",
+    "海上自衛隊横須賀地方総監部田戸台分庁舎\n（旧横須賀鎮守府司令庁長官官舎）",
+    "猿島砲台跡全景（横須賀市）",
+    "旧佐世保無線電信所（針尾送信所）施設",
+    "舞鶴赤れんがパーク",
+    "東郷邸（舞鶴市）"
+  ],
+  "culturalProperties": [
+    {
+      "name": "米海軍横須賀基地Ｃ１建物（旧横須賀鎮守府庁舎）",
+      "kana": "",
+      "status": "未指定\n非公開",
+      "location": "神奈川県横須賀市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2377/"
+    },
+    {
+      "name": "米海軍横須賀基地Ｃ２建物（旧横須賀鎮守府会議所・横須賀海軍艦船部庁舎）",
+      "kana": "",
+      "status": "未指定\n非公開",
+      "location": "神奈川県横須賀市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2378/"
+    },
+    {
+      "name": "米海軍横須賀基地Ｂ39建物（旧横須賀海軍工廠庁舎）",
+      "kana": "",
+      "status": "未指定\n非公開",
+      "location": "神奈川県横須賀市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2379/"
+    },
+    {
+      "name": "海上自衛隊横須賀地方総監部田戸台分庁舎（旧横須賀鎮守府司令長官官舎）",
+      "kana": "",
+      "status": "未指定\n限定見学会等あり",
+      "location": "神奈川県横須賀市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2380/"
+    },
+    {
+      "name": "逸見波止場衛門",
+      "kana": "",
+      "status": "未指定",
+      "location": "神奈川県横須賀市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2381/"
+    },
+    {
+      "name": "猿島砲台跡(東京湾要塞跡)",
+      "kana": "",
+      "status": "国史跡",
+      "location": "神奈川県横須賀市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2382/"
+    },
+    {
+      "name": "千代ヶ崎砲台跡(東京湾要塞跡)",
+      "kana": "",
+      "status": "国史跡\n限定見学会等あり",
+      "location": "神奈川県横須賀市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2383/"
+    },
+    {
+      "name": "観音崎砲台跡(観音崎地区)",
+      "kana": "",
+      "status": "未指定",
+      "location": "神奈川県横須賀市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2384/"
+    },
+    {
+      "name": "三軒家砲台跡(観音崎地区)",
+      "kana": "",
+      "status": "未指定",
+      "location": "神奈川県横須賀市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2385/"
+    },
+    {
+      "name": "走水低砲台跡（走水地区）",
+      "kana": "",
+      "status": "未指定\nガイドツアーのみ見学可",
+      "location": "神奈川県横須賀市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2386/"
+    },
+    {
+      "name": "兵舎(東京湾第三海堡構造物)",
+      "kana": "",
+      "status": "県有形",
+      "location": "神奈川県横須賀市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2387/"
+    },
+    {
+      "name": "観測所(東京湾第三海堡構造物)",
+      "kana": "",
+      "status": "県有形\n毎月第一日曜日と行事開催日のみ公開",
+      "location": "神奈川県横須賀市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2388/"
+    },
+    {
+      "name": "探照灯(東京湾第三海堡構造物)",
+      "kana": "",
+      "status": "県有形\n毎月第一日曜日と行事開催日のみ公開",
+      "location": "神奈川県横須賀市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2389/"
+    },
+    {
+      "name": "砲側庫(東京湾第三海堡構造物)",
+      "kana": "",
+      "status": "県有形\n毎月第一日曜日と行事開催日のみ公開",
+      "location": "神奈川県横須賀市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2390/"
+    },
+    {
+      "name": "「ヨコスカ製銕所」「ヨコスカ造舩所」刻印れんが",
+      "kana": "",
+      "status": "未指定",
+      "location": "神奈川県横須賀市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2391/"
+    },
+    {
+      "name": "スチームハンマー（旧横須賀製鉄所設置）1865年オランダ製　0.5トン片持型・３トン門型",
+      "kana": "",
+      "status": "国重文",
+      "location": "神奈川県横須賀市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2392/"
+    },
+    {
+      "name": "米海軍横須賀基地　ドライドック１～６号　（旧横須賀製鉄所・造船所・海軍工廠第一～第六号船渠）",
+      "kana": "",
+      "status": "未指定\n非公開",
+      "location": "神奈川県横須賀市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2393/"
+    },
+    {
+      "name": "近代造船所建築図面資料230点",
+      "kana": "",
+      "status": "市有形",
+      "location": "神奈川県横須賀市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2394/"
+    },
+    {
+      "name": "走水水源地　煉瓦造貯水池・鉄筋コンクリート造浄水池",
+      "kana": "",
+      "status": "国登録\n限定見学会等あり",
+      "location": "神奈川県横須賀市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2395/"
+    },
+    {
+      "name": "逸見浄水場　緩速ろ過池調整室４棟・配水池入口２棟・ヴェンチュリーメーター室１棟",
+      "kana": "",
+      "status": "国登録\n限定見学会等あり",
+      "location": "神奈川県横須賀市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2396/"
+    },
+    {
+      "name": "七釜トンネル",
+      "kana": "",
+      "status": "未指定",
+      "location": "神奈川県横須賀市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2397/"
+    },
+    {
+      "name": "横須賀港周辺の絵図",
+      "kana": "",
+      "status": "未指定",
+      "location": "神奈川県横須賀市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2398/"
+    },
+    {
+      "name": "記念艦三笠（海上自衛隊横須賀地方総監部　旧三笠艦保存所）",
+      "kana": "",
+      "status": "未指定",
+      "location": "神奈川県横須賀市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2399/"
+    },
+    {
+      "name": "旧呉鎮守府司令長官官舎",
+      "kana": "きゅうくれちんじゅふしれいちょうかんかんしゃ",
+      "status": "国重要文化財",
+      "location": "広島県呉市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2400/"
+    },
+    {
+      "name": "呉市入船山記念館休憩所（旧東郷家住宅離れ）",
+      "kana": "くれしいりふねやまきねんかんきゅうけいじょ（きゅうとうごうけじゅうたくはなれ）",
+      "status": "国登録有形文化財",
+      "location": "広島県呉市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2401/"
+    },
+    {
+      "name": "海上自衛隊呉地方総監部第一庁舎（旧呉鎮守府庁舎）、地区内のれんが建物群及び呉鎮守府地下施設群",
+      "kana": "かいじょうじえいたいくれちほうそうかんぶだいいちちょうしゃ（きゅうくれちんじゅふちょうしゃ），ちくないのれんがたてものぐんおよびくれちんじゅふちかしせつぐん",
+      "status": "未指定\n日曜日のみ公開（要事前予約）",
+      "location": "広島県呉市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2402/"
+    },
+    {
+      "name": "呉市水道局二河水源地取入口",
+      "kana": "くれしすいどうきょくにこうすいげんちとりいれぐち",
+      "status": "国登録有形文化財",
+      "location": "広島県呉市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2403/"
+    },
+    {
+      "name": "本庄水源地堰堤水道施設（堰堤、丸井戸、第一量水井、階段）",
+      "kana": "ほんじょうすいげんちえんていすいどうしせつ（えんてい、まるいど、だいいちりょうすいせい、かいだん）",
+      "status": "国重要文化財\n桜の開花時期のみ公開",
+      "location": "広島県呉市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2404/"
+    },
+    {
+      "name": "呉市水道局宮原浄水場低区配水池",
+      "kana": "くれしすいどうきょくみやはらじょうすいじょうていくはいすいち",
+      "status": "国登録有形文化財\n非公開（外観展望可）",
+      "location": "広島県呉市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2405/"
+    },
+    {
+      "name": "アレイからすこじま（旧呉海軍工廠本部前護岸及び関連施設）",
+      "kana": "（きゅうくれかいぐんこうしょうほんぶまえごがんおよびかんれんしせつ）",
+      "status": "未指定",
+      "location": "広島県呉市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2406/"
+    },
+    {
+      "name": "旧呉海軍工廠塔時計（呉市入船山記念館内）",
+      "kana": "きゅうくれかいぐんこうしょうとうどけい",
+      "status": "市有形文化財",
+      "location": "広島県呉市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2407/"
+    },
+    {
+      "name": "昭和町れんが倉庫群 (株)ダイクレ呉第二工場亜鉛メッキ工場（旧呉海軍工廠砲熕部精密兵器工場）",
+      "kana": "しょうわまちれんがそうこぐん　かぶしきがいしゃ　だいくれくれだいにこうじょうあえんめっきこうじょう（きゅうくれかいぐんこうしょうほうこうぶせいみつへいきこうじょう）",
+      "status": "未指定\n非公開（外観展望可）",
+      "location": "広島県呉市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2408/"
+    },
+    {
+      "name": "昭和町れんが倉庫群 呉貿倉庫運輸(株)8号倉庫ほか（旧呉海軍工廠造兵部大砲庫など）",
+      "kana": "しょうわまちれんがそうこぐん　くれぼうそうこうんゆ　かぶしきがいしゃ　はちごうそうこほか（きゅうくれかいぐんこうしょうぞうへいぶたいほうこなど）",
+      "status": "未指定\n非公開（外観展望可）",
+      "location": "広島県呉市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2409/"
+    },
+    {
+      "name": "呉市入船山記念館旧高烏砲台火薬庫",
+      "kana": "くれしいりふねやまきねんかんきゅうたかがらすほうだいかやくこ",
+      "status": "国登録有形文化財",
+      "location": "広島県呉市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2410/"
+    },
+    {
+      "name": "呉湾（広湾）を守る砲台群　高烏砲台跡",
+      "kana": "くれわん（ひろわん）をまもるほうだいぐん　たかがらすほうだいあと",
+      "status": "未指定",
+      "location": "広島県呉市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2411/"
+    },
+    {
+      "name": "呉湾（広湾）を守る砲台群　大空山砲台跡",
+      "kana": "くれわん（ひろわん）をまもるほうだいぐん　おおぞらやまほうだいあと",
+      "status": "未指定",
+      "location": "広島県呉市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2412/"
+    },
+    {
+      "name": "呉軍港全図（呉市入船山記念館所蔵）",
+      "kana": "くれぐんこうぜんず（くれしいりふねやまきねんかんしょぞう）",
+      "status": "未指定",
+      "location": "広島県呉市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2413/"
+    },
+    {
+      "name": "ジャパンマリンユナイテッド(株)呉事業所大屋根（旧呉海軍工廠造船部造船船渠大屋根）",
+      "kana": "くれじぎょうしょおおやね（きゅうくれかいぐんこうしょうぞうせんぶぞうせんせんきょおおやね）",
+      "status": "未指定\n非公開（外観展望可）",
+      "location": "広島県呉市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2414/"
+    },
+    {
+      "name": "呉市海事歴史科学館（大和ミュージアム）の所蔵資料",
+      "kana": "くれしかいじれきしかがくかん（やまとみゅーじあむ）のしょぞうしりょう",
+      "status": "未指定",
+      "location": "広島県呉市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2415/"
+    },
+    {
+      "name": "旧呉海軍工廠海軍技手養成所跡と周辺の海軍遺構",
+      "kana": "きゅうくれかいぐんこうしょうかいぐんぎてようせいじょあととしゅうへんのかいぐんいこう",
+      "status": "未指定",
+      "location": "広島県呉市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2416/"
+    },
+    {
+      "name": "長迫公園（旧海軍墓地）",
+      "kana": "ながさここうえん（きゅうかいぐんぼち）",
+      "status": "未指定",
+      "location": "広島県呉市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2417/"
+    },
+    {
+      "name": "歴史の見える丘",
+      "kana": "れきしのみえるおか",
+      "status": "未指定",
+      "location": "広島県呉市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2418/"
+    },
+    {
+      "name": "亀ヶ首発射場跡",
+      "kana": "かめがくびはっしゃじょうあと",
+      "status": "未指定",
+      "location": "広島県呉市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2419/"
+    },
+    {
+      "name": "海上保安大学校煉瓦ホール（旧呉海軍工廠砲熕部火工場機械室）",
+      "kana": "かいじょうほあんだいがっこうれんがほーる（きゅうくれかいぐんこうしょうほうこうぶかこうじょうきかいしつ）",
+      "status": "市有形文化財",
+      "location": "広島県呉市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2420/"
+    },
+    {
+      "name": "旧佐世保無線電信所（針尾送信所）施設",
+      "kana": "きゅうさせぼむせんでんしんしょ（はりおそうしんしょ）しせつ",
+      "status": "国重文",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2421/"
+    },
+    {
+      "name": "旧海軍佐世保鎮守府凱旋記念館（佐世保市民文化ホール）",
+      "kana": "きゅうかいぐんさせぼちんじゅふがいせんきねんかん（させぼしみんぶんかほーる）",
+      "status": "国登録",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2422/"
+    },
+    {
+      "name": "西九州倉庫（株）前畑1号倉庫（旧第五水雷庫）",
+      "kana": "にしきゅうしゅうそうこ　まえはた１ごうそうこ（きゅうだいごすいらいこ）",
+      "status": "未指定\n外観のみ見学可",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2423/"
+    },
+    {
+      "name": "岡本水源地",
+      "kana": "おかもとすいげんち",
+      "status": "未指定\n非公開・一般立入禁止",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2424/"
+    },
+    {
+      "name": "山ノ田水源地",
+      "kana": "やまのたすいげんち",
+      "status": "未指定\n非公開・一般立入禁止",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2425/"
+    },
+    {
+      "name": "立神係船池（旧修理艦船繋留場）",
+      "kana": "たてがみけいせんち（きゅうしゅうりかんせんけいりゅうじょう）",
+      "status": "未指定\n外観のみ見学可",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2426/"
+    },
+    {
+      "name": "佐世保重工業（株）250トンクレーン",
+      "kana": "させぼじゅうこうぎょう　２５０トンクレーン",
+      "status": "国登録\n外観のみ見学可",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2427/"
+    },
+    {
+      "name": "佐世保重工業（株）第5、第6ドック",
+      "kana": "させぼじゅうこうぎょう　だい５、だい６ドック",
+      "status": "未指定\n非公開・一般立入禁止",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2428/"
+    },
+    {
+      "name": "赤崎貯油所旧地下重油槽",
+      "kana": "あかさきちょゆじょきゅうちかじゅうゆそう",
+      "status": "未指定\n外観のみ見学可",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2429/"
+    },
+    {
+      "name": "庵崎貯油所地下重油槽",
+      "kana": "いおりざきちょゆじょちかじゅうゆそう",
+      "status": "未指定\n非公開・一般立入禁止",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2430/"
+    },
+    {
+      "name": "旧佐世保要塞砲兵連隊跡（佐世保要塞及び関連施設）",
+      "kana": "きゅうさせぼようさいほうへいれんたいあと（させぼようさいおよびかんれんしせつ）",
+      "status": "未指定\n外観のみ見学可",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2431/"
+    },
+    {
+      "name": "旧佐世保弾薬本庫（佐世保要塞及び関連施設）",
+      "kana": "きゅうさせぼだんやくほんこ（させぼようさいおよびかんれんしせつ）",
+      "status": "未指定\n外観のみ見学可",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2432/"
+    },
+    {
+      "name": "丸出山堡塁砲台跡・観測所跡（佐世保要塞及び関連施設）",
+      "kana": "まるでやまほうるいほうだいあと・かんそくじょあと（させぼようさいおよびかんれんしせつ）",
+      "status": "未指定",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2433/"
+    },
+    {
+      "name": "俵ヶ浦弾薬本庫（佐世保要塞及び関連施設）",
+      "kana": "たわらがうらだんやくほんこ（させぼようさいおよびかんれんしせつ）",
+      "status": "未指定\n非公開・一般立入禁止",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2434/"
+    },
+    {
+      "name": "馬川兵舎跡・演習砲台跡（佐世保要塞及び関連施設）",
+      "kana": "うまがわへいしゃあと・えんしゅうほうだいあと（させぼようさいおよびかんれんしせつ）",
+      "status": "未指定\n外観のみ見学可",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2435/"
+    },
+    {
+      "name": "小首砲台跡・地区司令所跡（佐世保要塞及び関連施設）",
+      "kana": "こくびほうだいあと・ちくしれいしょあと（させぼようさいおよびかんれんしせつ）",
+      "status": "未指定\n限定見学可（日時指定・要事前予約等）",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2436/"
+    },
+    {
+      "name": "高後崎砲台跡（佐世保要塞及び関連施設）",
+      "kana": "こうござきほうだいあと（させぼようさいおよびかんれんしせつ）",
+      "status": "未指定\n外観のみ見学可",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2437/"
+    },
+    {
+      "name": "平瀬煉瓦倉庫群",
+      "kana": "ひらせれんがそうこぐん",
+      "status": "未指定\n外観のみ見学可",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2438/"
+    },
+    {
+      "name": "立神煉瓦倉庫群",
+      "kana": "たてがみれんがそうこぐん",
+      "status": "未指定\n外観のみ見学可",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2439/"
+    },
+    {
+      "name": "前畑火薬庫",
+      "kana": "まえはたかやくこ",
+      "status": "未指定\n外観のみ見学可",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2440/"
+    },
+    {
+      "name": "南風崎トンネル",
+      "kana": "はえのさきとんねる",
+      "status": "未指定",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2441/"
+    },
+    {
+      "name": "清水の瀬橋梁",
+      "kana": "しみずのせきょうりょう",
+      "status": "未指定",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2442/"
+    },
+    {
+      "name": "佐世保鎮守府水道施設群",
+      "kana": "させぼちんじゅふすいどうしせつぐん",
+      "status": "未指定\n非公開・一般立入禁止",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2443/"
+    },
+    {
+      "name": "佐世保市水道局水道施設群",
+      "kana": "させぼしすいどうきょくすいどうしせつぐん",
+      "status": "未指定\n外観のみ見学可",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2444/"
+    },
+    {
+      "name": "干尽倉庫群",
+      "kana": "ひづくしそうこぐん",
+      "status": "未指定\n外観のみ見学可",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2445/"
+    },
+    {
+      "name": "九州旅客鉄道（株）鉄道施設群",
+      "kana": "きゅうしゅうりょかくてつどう　てつどうしせつぐん",
+      "status": "未指定",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2446/"
+    },
+    {
+      "name": "松浦鉄道（株）鉄道施設群",
+      "kana": "まつうらてつどう　てつどうしせつぐん",
+      "status": "未指定（一部国登録）",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2447/"
+    },
+    {
+      "name": "田島岳高射砲台跡（海軍防備隊、警備隊砲台群）",
+      "kana": "たじまだけこうしゃほうだいあと（かいぐんぼうびたい、けいびたいほうだいぐん）",
+      "status": "未指定",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2448/"
+    },
+    {
+      "name": "大崎高射砲台跡（海軍防備隊、警備隊砲台群）",
+      "kana": "おおさきこうしゃほうだいあと（かいぐんぼうびたい、けいびたいほうだいぐん）",
+      "status": "未指定",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2449/"
+    },
+    {
+      "name": "田島岳空戦指揮所跡（海軍防備隊、警備隊砲台群）",
+      "kana": "たじまだけくうせんしきしょあと（かいぐんぼうびたい、けいびたいほうだいぐん）",
+      "status": "未指定",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2450/"
+    },
+    {
+      "name": "高島番岳高射砲台跡（海軍防備隊、警備隊砲台群）",
+      "kana": "たかしまばんだけこうしゃほうだいあと（かいぐんぼうびたい、けいびたいほうだいぐん）",
+      "status": "未指定",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2451/"
+    },
+    {
+      "name": "八天岳高射砲台跡（海軍防備隊、警備隊砲台群）",
+      "kana": "はってんだけこうしゃほうだいあと（かいぐんぼうびたい、けいびたいほうだいぐん）",
+      "status": "未指定",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2452/"
+    },
+    {
+      "name": "黒島名切砲台跡（海軍防備隊、警備隊砲台群）",
+      "kana": "くろしまなきりほうだいあと（かいぐんぼうびたい、けいびたいほうだいぐん）",
+      "status": "未指定（一部重文景）",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2453/"
+    },
+    {
+      "name": "無窮洞（海軍防備隊、警備隊砲台群）",
+      "kana": "むきゅうどう（かいぐんぼうびたい、けいびたいほうだいぐん）",
+      "status": "未指定",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2454/"
+    },
+    {
+      "name": "戸尾市場（海軍防備隊、警備隊砲台群）",
+      "kana": "とのおいちば（かいぐんぼうびたい、けいびたいほうだいぐん）",
+      "status": "未指定",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2455/"
+    },
+    {
+      "name": "佐世保重工業（株）佐世保造船所（旧佐世保海軍工廠）施設群",
+      "kana": "させぼじゅうこうぎょう　させぼぞうせんじょ（きゅうさせぼかいぐんこうしょう）しせつぐん",
+      "status": "未指定\n外観のみ見学可",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2456/"
+    },
+    {
+      "name": "佐世保鎮守府庁、海兵団関連施設群",
+      "kana": "させぼちんじゅふちょう、かいへいだんかんれんしせつぐん",
+      "status": "未指定\n限定見学可（日時指定・要事前予約等）",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2457/"
+    },
+    {
+      "name": "佐世保鎮守府関連記念碑群",
+      "kana": "させぼちんじゅふかんれんきねんひぐん",
+      "status": "未指定",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2458/"
+    },
+    {
+      "name": "東山公園（旧海軍墓地）",
+      "kana": "ひがしやまこうえん（きゅうかいぐんぼち）",
+      "status": "未指定",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2459/"
+    },
+    {
+      "name": "吉村長策関連史料群",
+      "kana": "よしむらちょうさくかんれんしりょうぐん",
+      "status": "未指定\n非公開・一般立入禁止",
+      "location": "長崎県佐世保市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2460/"
+    },
+    {
+      "name": "舞鶴赤れんがパーク 1号棟～5号棟（舞鶴旧鎮守府倉庫施設）",
+      "kana": "まいづるあかれんがぱーく１ごうとうから５ごうとう（まいづるきゅうちんじゅふそうこしせつ）",
+      "status": "国重文",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2461/"
+    },
+    {
+      "name": "旧舞鶴鎮守府軍需部倉庫",
+      "kana": "きゅうまいづるちんじゅふぐんじゅぶそうこ",
+      "status": "国重文\n外観のみ見学可",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2462/"
+    },
+    {
+      "name": "海上自衛隊舞鶴補給所 No.2、No.3、No.4、No.17倉庫（舞鶴旧鎮守府衣糧庫・被服庫等）",
+      "kana": "かいじょうじえいたいまいづるほきゅうじょなんばー２、なんばー３、なんばー４、なんばー17そうこ（まいづるきゅうちんじゅふいりょうこ・ひふくことう）",
+      "status": "未指定\n外観のみ見学可",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2463/"
+    },
+    {
+      "name": "海上自衛隊舞鶴地方総監部会議所（旧舞鶴鎮守府司令長官官舎）",
+      "kana": "かいじょうじえいたいまいづるちほうそうかんぶかいぎしょ（きゅうまいづるちんじゅふしれいちょうかんかんしゃ）",
+      "status": "未指定\n限定見学可（日時指定・要事前予約等）",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2464/"
+    },
+    {
+      "name": "ジャパンマリンユナイテッド(株)舞鶴事業所施設（旧舞鶴鎮守府海軍工廠）",
+      "kana": "じゃぱんまりんゆないてっとかぶしきがいしゃまいづるじむしょしせつ（きゅうまいづるちんじゅふかいんぐんこうしょう）",
+      "status": "未指定\n非公開・一般立入禁止",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2465/"
+    },
+    {
+      "name": "海上自衛隊舞鶴警備隊正門（旧舞鶴鎮守府西門）",
+      "kana": "かいじょうじえいたいまいづるけいびたいせいもん（きゅうまいづるちんじゅふにしもん）",
+      "status": "未指定",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2466/"
+    },
+    {
+      "name": "海上自衛隊舞鶴地方総監部大講堂及び海軍記念館収蔵資料（旧海軍機関学校大講堂及び鎮守府関係資料）",
+      "kana": "かいじょうじえいたいまいづるちほうそうかんぶだいこうどうおよびかいぐんきねんかんしゅうぞうしりょう（きゅうかいぐんきかんがっこうだいこうどうおよびちんじゅふかんけいしりょう）",
+      "status": "未指定\n限定見学可（日時指定・要事前予約等）",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2467/"
+    },
+    {
+      "name": "海上自衛隊舞鶴地方総監部第一庁舎及び第四術科学校校舎（旧海軍機関学校庁舎及び生徒館）",
+      "kana": "かいじょうじえいたいまいづるちほうそうかんぶだいいちちょうしゃおよびだいよんじゅつかがっこうこうしゃ（きゅうかいぐんきかんがっこうちょうしゃおよびせいとかん）",
+      "status": "未指定\n非公開・一般立入禁止",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2468/"
+    },
+    {
+      "name": "市道北吸・桃山線　北吸トンネル（旧軍港引込線北吸隧道）",
+      "kana": "しどうきたすい・ももやません　きたすいとんねる（きゅうぐんこうひきこみせんきたすいずいどう）",
+      "status": "国登録\n見学可",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2469/"
+    },
+    {
+      "name": "旧北吸浄水場配水池施設（旧舞鶴鎮守府水道施設）",
+      "kana": "きゅうきたすいじょうすいじょうはいすいちしせつ（きゅうまいづるちんんじゅふすいどうしせつ）",
+      "status": "国重文\n外観のみ見学可",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2470/"
+    },
+    {
+      "name": "舞鶴市水道施設桂貯水池（旧舞鶴鎮守府水道施設 桂取水堰堤）",
+      "kana": "まいづるしすいどうしせつかつらちょすいち（きゅうまいづるちんじゅふすいどうしせつ かつらしゅすいえんてい）",
+      "status": "国重文\n非公開・一般立入禁止",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2471/"
+    },
+    {
+      "name": "舞鶴市水道施設岸谷貯水池（旧舞鶴鎮守府水道施設 岸谷川下流取水堰堤）",
+      "kana": "まいづるしすいどうしせつきしだにちょすいち（きゅうまいづるちんじゅふすいどうしせつ きしだにかりゅうしゅすいえんてい）",
+      "status": "国重文\n非公開・一般立入禁止",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2472/"
+    },
+    {
+      "name": "艦船名を名付けた市街地『新舞鶴市街図』",
+      "kana": "かんせんめいをなづけたしがいち『しんまいづるしがいず』",
+      "status": "未指定\n見学可",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2473/"
+    },
+    {
+      "name": "艦船名を名付けた市街地の景観",
+      "kana": "かんせんめいをなづけたしがいちのけいかん",
+      "status": "未指定",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2474/"
+    },
+    {
+      "name": "鎮守府周辺の石積護岸",
+      "kana": "ちんじゅふしゅうへんのいしづみごがん",
+      "status": "未指定",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2475/"
+    },
+    {
+      "name": "JR舞鶴線隧道・橋梁施設（官設舞鶴線隧道・橋梁施設）",
+      "kana": "じぇーあーるまいづるせんずいどう・きょうりょうしせつ（かんせつまいづるせんずいどう・きょうりょうしせつ）",
+      "status": "未指定\n外観のみ見学可",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2476/"
+    },
+    {
+      "name": "JR小浜線施設 松尾寺駅（旧国鉄小浜線松尾寺停車場）",
+      "kana": "じぇーあーるおばませんしせつまつのおでらえき（きゅうこくてつおばませんまつおでらていしゃじょう）",
+      "status": "国登録\n見学可",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2477/"
+    },
+    {
+      "name": "京都丹後鉄道宮舞線隧道・橋梁施設　由良川橋梁（旧国鉄峰山線由良川橋梁）",
+      "kana": "きょうとたんごてつどうみたまいせんずいどう・きょうりょうしせつ　ゆらがわきょうりょう（きゅうこくてつみねやませんゆらがわきょうりょう）",
+      "status": "未指定\n外観のみ見学可",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2478/"
+    },
+    {
+      "name": "旧岡田橋",
+      "kana": "きゅうおかだばし",
+      "status": "府指定\n見学可",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2479/"
+    },
+    {
+      "name": "旧舞鶴要塞跡（旧舞鶴要塞跡）",
+      "kana": "きゅうまいづるようさいあと（きゅうまいづるようさいあと）",
+      "status": "未指定",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2480/"
+    },
+    {
+      "name": "槙山砲台跡（旧舞鶴要塞跡）",
+      "kana": "まきやまほうだいあと（きゅうまいづるようさいあと）",
+      "status": "未指定\n外観のみ見学可",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2481/"
+    },
+    {
+      "name": "葦谷砲台跡（旧舞鶴要塞跡）",
+      "kana": "あしだにほうだいあと（きゅうまいづるようさいあと）",
+      "status": "未指定\n外観のみ見学可",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2482/"
+    },
+    {
+      "name": "金岬砲台跡（旧舞鶴要塞跡）",
+      "kana": "かながさきほうだいあと（きゅうまいづるようさいあと）",
+      "status": "未指定\n外観のみ見学可",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2483/"
+    },
+    {
+      "name": "建部山堡塁砲台跡（旧舞鶴要塞跡）",
+      "kana": "たてべさんほるいほうだいあと（きゅうまいづるようさいあと）",
+      "status": "未指定\n外観のみ見学可",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2484/"
+    },
+    {
+      "name": "砲兵大隊正門跡（旧舞鶴要塞跡）",
+      "kana": "ほうへいだいたいせいもんあと（きゅうまいづるようさいあと）",
+      "status": "未指定\n外観のみ見学可",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2485/"
+    },
+    {
+      "name": "神崎煉瓦ホフマン式輪窯及び湊十二社手洗所（旧京都竹村丹後製所窯所煉瓦窯）",
+      "kana": "かんざきれんがほふまんしきりんようおよびみなとじゅうにしゃてあらいじょ(きゅうきょうとたけむらたんごせいしょようしょれんががま)",
+      "status": "国登録\n限定見学可（要事前予約）",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2486/"
+    },
+    {
+      "name": "旧海軍北吸官舎群（旧海軍北吸乙号官舎）",
+      "kana": "きゅうかいぐんきたすいかんしゃぐん（きゅうかいぐんきたすいおつごうかんしゃ）",
+      "status": "未指定\n外観のみ見学可",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2487/"
+    },
+    {
+      "name": "旧飯野寅吉邸",
+      "kana": "きゅういいのとらきちてい",
+      "status": "未指定\n非公開・一般立入禁止",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2488/"
+    },
+    {
+      "name": "「海軍割烹術参考書」及び「海軍厨業管理教科書」",
+      "kana": "「かいぐんかっぽうじゅつさんこうしょ」および「かいぐんちゅうぎょうかんりきょうかしょ」",
+      "status": "未指定\n非公開・一般立入禁止",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2489/"
+    },
+    {
+      "name": "海軍防備隊、警備隊砲台群",
+      "kana": "かいぐんぼうびたい、けいびたいほうだいぐん",
+      "status": "未指定",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2490/"
+    },
+    {
+      "name": "共楽公園（海軍墓地）",
+      "kana": "きょうらくこうえん（かいぐんぼち）",
+      "status": "未指定\n見学可",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2491/"
+    },
+    {
+      "name": "舞鶴鎮守府関連記念碑群",
+      "kana": "まいづるちんじゅふかんれんきねんひぐん",
+      "status": "未指定",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2492/"
+    },
+    {
+      "name": "舞鶴鎮守府周辺寺社群",
+      "kana": "まいづるちんじゅふしゅうへんじしゃぐん",
+      "status": "未指定\n見学可",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2493/"
+    },
+    {
+      "name": "舞鶴鎮守府島嶼施設",
+      "kana": "まいづるちんじゅふとうしょしせつ",
+      "status": "未指定",
+      "location": "京都府舞鶴市",
+      "url": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/2494/"
+    }
+  ]
+}

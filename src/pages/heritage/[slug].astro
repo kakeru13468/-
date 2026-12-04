@@ -1,0 +1,134 @@
+---
+import Base from '../../layouts/Base.astro';
+import { heritages, regionLabel, prefZh, type Heritage } from '../../lib/data';
+import { periodZh, THEMES_ZH } from '../../lib/regions';
+
+export function getStaticPaths() {
+  return heritages.map((h, i) => ({ params: { slug: h.slug }, props: { h, prev: heritages[i - 1], next: heritages[i + 1] } }));
+}
+interface Props { h: Heritage; prev?: Heritage; next?: Heritage }
+const { h, prev, next } = Astro.props;
+
+const zh = h.zh;
+const desc = zh
+  ? zh.summary.replace(/\s+/g, '').slice(0, 110) + '…'
+  : `日本遺產 #${h.slug}「${h.title}」（${h.prefectures.join('・')}，${h.year} 年度認定）的介紹、構成文化財與檢定考試重點。`;
+const pageTitle = zh ? `${h.title}（${zh.title}）` : h.title;
+const cpsCollapsed = h.culturalProperties.length > 15;
+const ld = {
+  '@context': 'https://schema.org', '@type': ['TouristAttraction', 'LandmarksOrHistoricalBuildings'],
+  name: h.title, alternateName: zh?.title, description: desc,
+  url: new URL(`/heritage/${h.slug}/`, Astro.site).href,
+  address: h.prefectures.map((p) => ({ '@type': 'PostalAddress', addressRegion: p, addressCountry: 'JP' })),
+  isBasedOn: h.sourceUrl,
+  inLanguage: 'zh-Hant-TW',
+};
+---
+<Base title={pageTitle} description={desc} crumbs={[{ name: '遺產總覽', href: '/heritage/' }, { name: `#${h.slug} ${h.title}` }]} jsonLd={ld} ogType="article">
+  <article>
+    <header class="h-head">
+      <p class="num">日本遺產 #{h.slug}・{h.year} 年度認定</p>
+      <h1 lang="ja">{h.title}</h1>
+      {h.subtitle && <p class="sub" lang="ja">{h.subtitle}</p>}
+      {zh && <p class="zh-title">{zh.title}</p>}
+      <dl class="facts">
+        <div><dt>所在地</dt><dd>{h.prefectures.map(prefZh).join('、')}（{h.regions.map(regionLabel).join('・')}）</dd></div>
+        <div><dt>年代</dt><dd>{h.periods.map(periodZh).join('、') || '—'}</dd></div>
+        <div><dt>主題</dt><dd>{h.themes.map((t) => THEMES_ZH[t] ?? t).join('、') || '—'}</dd></div>
+        <div><dt>構成文化財</dt><dd>{h.culturalProperties.length} 件</dd></div>
+      </dl>
+      <div class="actions">
+        {h.questionCount > 0
+          ? <a class="btn btn-primary" href={`/practice/?story=${h.id}`}>練習這個遺產（{h.questionCount} 題）</a>
+          : <span class="tag">題目準備中</span>}
+        <a class="btn" href={h.sourceUrl} target="_blank" rel="noopener">日本遺産ポータルサイト原頁 ↗</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>中文導讀</h2>
+      {zh ? <div class="prose">{zh.summary.split(/\n{2,}/).map((p) => <p>{p}</p>)}</div>
+          : <p class="notice">這個遺產的中文導讀還在整理中，可以先閱讀下方的ストーリー原文。</p>}
+    </section>
+
+    {zh && (zh.points?.length || zh.points2?.length || zh.points1?.length) && (
+      <section>
+        <h2>考試重點</h2>
+        <div class="grid points">
+          {zh.points?.length && (<div class="card"><h3><span class="tag tag-accent">3級</span> 故事首頁必記</h3><ul>{zh.points.map((p) => <li>{p}</li>)}</ul></div>)}
+          {zh.points2?.length && (<div class="card"><h3><span class="tag tag-accent">2級</span> 延伸理解</h3><ul>{zh.points2.map((p) => <li>{p}</li>)}</ul></div>)}
+          {zh.points1?.length && (<div class="card"><h3><span class="tag tag-accent">1級</span> 構成文化財與關聯</h3><ul>{zh.points1.map((p) => <li>{p}</li>)}</ul></div>)}
+        </div>
+      </section>
+    )}
+
+    <section>
+      <h2>ストーリー原文（日文）</h2>
+      <p class="muted small">3級、2級主要從這一頁出題（含目次以下的內文）。</p>
+      <blockquote class="lead-ja" lang="ja">{h.lead.split('\n').map((l) => <span>{l}<br /></span>)}</blockquote>
+      {h.sections.length > 0 && (
+        <details class="story-full">
+          <summary>展開全文（{h.sections.length} 段）</summary>
+          <div lang="ja">
+            {h.sections.map((s) => (
+              <section>
+                {s.heading && <h3>{s.heading}</h3>}
+                {s.text.split(/\n{2,}/).map((p) => <p>{p}</p>)}
+              </section>
+            ))}
+          </div>
+        </details>
+      )}
+      <p class="cite small">出典：「{h.title}」日本遺産ポータルサイト（文化庁）<a href={h.sourceUrl} target="_blank" rel="noopener">{h.sourceUrl}</a>（{h.fetchedAt} 取得）。本站僅調整版面，原文未修改。</p>
+    </section>
+
+    <section>
+      <h2>構成文化財（{h.culturalProperties.length} 件）</h2>
+      <p class="muted small">1級會從構成文化財頁面出題。</p>
+      <details class="cps" open={!cpsCollapsed}>
+        <summary>{cpsCollapsed ? `展開全部 ${h.culturalProperties.length} 件` : '構成文化財一覽'}</summary>
+        <div class="table-wrap">
+          <table lang="ja">
+            <thead><tr><th>名稱</th><th>指定等の状況</th><th>所在地</th></tr></thead>
+            <tbody>
+              {h.culturalProperties.map((c) => (
+                <tr><td><span class="kana">{c.kana}</span>{c.name}</td><td>{c.status}</td><td>{c.location}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </details>
+      <p class="cite small">出典：日本遺産ポータルサイト（文化庁）<a href={`${h.sourceUrl}culturalproperties/`} target="_blank" rel="noopener">構成文化財</a></p>
+    </section>
+
+    <nav class="pager" aria-label="上一個與下一個遺產">
+      {prev ? <a href={`/heritage/${prev.slug}/`} rel="prev">← #{prev.slug} <span lang="ja">{prev.title}</span></a> : <span />}
+      {next ? <a href={`/heritage/${next.slug}/`} rel="next">#{next.slug} <span lang="ja">{next.title}</span> →</a> : <span />}
+    </nav>
+  </article>
+</Base>
+
+<style>
+  .h-head { padding: 8px 0 8px; }
+  .num { color: var(--accent); font-weight: 700; margin: 0; font-size: .9rem; letter-spacing: .04em; }
+  .sub { color: var(--ink-2); margin: -.2em 0 .3em; }
+  .zh-title { font-size: 1.15rem; font-weight: 600; margin: 0 0 .6em; }
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px 24px; margin: 16px 0; padding: 16px 20px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+  .facts div { display: flex; gap: 12px; }
+  .facts dt { color: var(--ink-3); min-width: 5em; font-size: .9rem; padding-top: 2px; }
+  .facts dd { margin: 0; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .prose p { margin: 0 0 1em; }
+  .points { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .points h3 { margin-top: 0; font-size: 1rem; }
+  .points ul { margin: 0; padding-left: 1.2em; }
+  .points li { margin: .35em 0; }
+  .lead-ja { margin: 0 0 16px; padding: 16px 20px; border-left: 4px solid var(--accent); background: var(--surface); border-radius: 0 var(--radius) var(--radius) 0; color: var(--ink-2); line-height: 1.9; }
+  details > summary { cursor: pointer; font-weight: 600; color: var(--indigo); padding: 8px 0; }
+  .story-full > div { padding: 0 4px; }
+  .story-full p { line-height: 1.95; }
+  .cite { color: var(--ink-3); word-break: break-all; }
+  .kana { display: block; font-size: .72rem; color: var(--ink-3); }
+  .pager { display: flex; justify-content: space-between; gap: 16px; margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); font-size: .92rem; }
+  .pager a { max-width: 48%; }
+</style>
