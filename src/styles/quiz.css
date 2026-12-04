@@ -51,3 +51,12 @@
 .review-list { padding-left: 1.6em; }
 .review-list > li { margin: 0 0 16px; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--ok); border-radius: 10px; }
 .review-list > li.ng { border-left-color: var(--ng); }
+
+/* 中文對照（只在交卷後的詳解出現） */
+.review-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.zh-toggle { display: inline-flex; align-items: center; gap: 6px; font-size: .9rem; cursor: pointer; }
+.zh { color: var(--ink-2, #5d574d); font-size: .9em; line-height: 1.7; }
+p.zh { margin: -8px 0 16px; white-space: pre-wrap; }
+p.zh mark { background: none; color: inherit; font-weight: 700; }
+.choice .zh, .statements .zh { display: block; font-size: .85em; }
+.explain p.zh { margin: 4px 0 8px; }

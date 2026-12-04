@@ -17,7 +17,13 @@ export interface Question {
   blanks?: Blank[];              // cloze
   explanation: string;
   source: { page: SourcePage; section?: string };
+  /** 執行時：打亂後每個位置對應的原始選項索引（用來對照中文） */
+  order?: number[];
+  blankOrders?: number[][];
 }
+
+/** 中文對照（交卷後才顯示）：p 題幹、c 選項、s 敘述、b 各空格選項、e 解說 */
+export interface QuestionZh { p: string; c?: string[]; s?: string[]; b?: string[][]; e: string }
 
 export const LEVELS: Record<Level, {
   name: string; items: number; pass: number; minutes: number; desc: string; stars: number;
@@ -93,14 +99,12 @@ export function buildExam(level: Level, bank: Question[], seed?: number) {
 /** 打亂單選題與填空題的選項順序（count 題的選項是「1個／2個…」不打亂） */
 export function shuffleChoices(q: Question, rand: () => number): Question {
   if (q.type === 'cloze' && q.blanks) {
-    return { ...q, blanks: q.blanks.map((b) => {
-      const order = shuffle(b.choices.map((_, i) => i), rand);
-      return { choices: order.map((i) => b.choices[i]), answer: order.indexOf(b.answer) };
-    }) };
+    const orders = q.blanks.map((b) => shuffle(b.choices.map((_, i) => i), rand));
+    return { ...q, blankOrders: orders, blanks: q.blanks.map((b, k) => ({ choices: orders[k].map((i) => b.choices[i]), answer: orders[k].indexOf(b.answer) })) };
   }
   if (q.type !== 'single' || !q.choices || q.answer == null) return q;
   const order = shuffle(q.choices.map((_, i) => i), rand);
-  return { ...q, choices: order.map((i) => q.choices![i]), answer: order.indexOf(q.answer) };
+  return { ...q, order, choices: order.map((i) => q.choices![i]), answer: order.indexOf(q.answer) };
 }
 
 /** 作答：single/count 為選項索引；cloze 為每個空格的選項索引陣列 */

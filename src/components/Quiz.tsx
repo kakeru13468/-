@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import {
   LEVELS, buildExam, grade, gradeQuestion, shuffle, shuffleChoices, rng, itemCount,
-  CLOZE_MARKS, LETTERS, type Answer, type Level, type Question,
+  CLOZE_MARKS, LETTERS, type Answer, type Level, type Question, type QuestionZh,
 } from '../lib/quiz';
 import { recordResult, load } from '../lib/storage';
 
@@ -35,6 +35,13 @@ export default function Quiz({ mode, level: initialLevel }: Props) {
   const [startAt, setStartAt] = useState(0);
   const [now, setNow] = useState(Date.now());
   const [result, setResult] = useState<ReturnType<typeof grade> | null>(null);
+  // 中文對照：作答時不顯示，交卷後才載入
+  const [zh, setZh] = useState<Record<string, QuestionZh> | null>(null);
+  const [showZh, setShowZh] = useState(true);
+  useEffect(() => {
+    if (phase !== 'done' || zh) return;
+    fetch('/data/questions-zh.json').then((r) => (r.ok ? r.json() : null)).then((d) => d && setZh(d)).catch(() => {});
+  }, [phase, zh]);
   const topRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -213,13 +220,16 @@ export default function Quiz({ mode, level: initialLevel }: Props) {
             {result.wrongIds.length > 0 && <a class="btn" href="/review/">到錯題本</a>}
           </div>
         </div>
-        <h2>詳解</h2>
+        <div class="review-head">
+          <h2>詳解</h2>
+          <label class="zh-toggle"><input type="checkbox" checked={showZh} onChange={(e) => setShowZh((e.target as HTMLInputElement).checked)} /> 顯示中文對照{showZh && !zh && '（載入中…）'}</label>
+        </div>
         <ol class="review-list">
           {qs.map((x) => {
             const g = gradeQuestion(x, answers[x.id]);
             return (
               <li class={g.correct === g.total ? 'ok' : 'ng'}>
-                <QuestionView q={x} answer={answers[x.id]} reveal story={bank.stories[x.story]} />
+                <QuestionView q={x} answer={answers[x.id]} reveal story={bank.stories[x.story]} zh={showZh ? zh?.[x.id] : undefined} />
               </li>
             );
           })}
@@ -278,9 +288,14 @@ export default function Quiz({ mode, level: initialLevel }: Props) {
   );
 }
 
-interface QVProps { q: Question; answer: Answer; reveal: boolean; onChoose?: (v: number, blank?: number) => void; story?: StoryRef; hideStory?: boolean }
+interface QVProps { q: Question; answer: Answer; reveal: boolean; onChoose?: (v: number, blank?: number) => void; story?: StoryRef; hideStory?: boolean; zh?: QuestionZh }
 
-function QuestionView({ q, answer, reveal, onChoose, story, hideStory }: QVProps) {
+const markBlanks = (text: string) => text.split(/(【[①-⑧]】)/).map((part) => /【[①-⑧]】/.test(part) ? <mark>{part.slice(1, 2)}</mark> : part);
+// ja 與中文相同（多為專有名詞）時不重複顯示
+const Zh = ({ text, block, ja }: { text?: string; block?: boolean; ja?: string }) =>
+  text && text !== ja ? (block ? <p class="zh" lang="zh-Hant-TW">{markBlanks(text)}</p> : <span class="zh" lang="zh-Hant-TW">{text}</span>) : null;
+
+function QuestionView({ q, answer, reveal, onChoose, story, hideStory, zh }: QVProps) {
   const choiceState = (i: number, correct: number | undefined, picked: number | undefined) => {
     if (!reveal) return picked === i ? 'picked' : '';
     if (i === correct) return 'correct';
@@ -292,7 +307,8 @@ function QuestionView({ q, answer, reveal, onChoose, story, hideStory }: QVProps
       {story && !hideStory && <p class="q-story"><a href={`/heritage/${story.slug}/`} target="_blank" rel="noopener">#{story.slug} <span lang="ja">{story.title}</span></a></p>}
       {q.type === 'cloze' ? (
         <>
-          <p class="q-prompt" lang="ja">{q.prompt.split(/(【[①-⑧]】)/).map((part) => /【[①-⑧]】/.test(part) ? <mark>{part.slice(1, 2)}</mark> : part)}</p>
+          <p class="q-prompt" lang="ja">{markBlanks(q.prompt)}</p>
+          <Zh text={zh?.p} block />
           {q.blanks!.map((b, bi) => {
             const picked = Array.isArray(answer) ? answer[bi] : undefined;
             return (
@@ -301,7 +317,7 @@ function QuestionView({ q, answer, reveal, onChoose, story, hideStory }: QVProps
                 <div class="choices" lang="ja">
                   {b.choices.map((c, i) => (
                     <button type="button" class={`choice ${choiceState(i, b.answer, picked)}`} aria-pressed={picked === i} disabled={!onChoose || reveal} onClick={() => onChoose?.(i, bi)}>
-                      <span class="key">{LETTERS[i]}</span>{c}
+                      <span class="key">{LETTERS[i]}</span><span>{c}<Zh text={zh?.b?.[bi]?.[q.blankOrders?.[bi]?.[i] ?? i]} ja={c} /></span>
                     </button>
                   ))}
                 </div>
@@ -312,11 +328,12 @@ function QuestionView({ q, answer, reveal, onChoose, story, hideStory }: QVProps
       ) : (
         <>
           <p class="q-prompt" lang="ja">{q.prompt}</p>
-          {q.type === 'count' && <ol class="statements" lang="ja">{q.statements!.map((s, i) => <li><span class="key">{STATEMENT_MARKS[i]}</span>{s}</li>)}</ol>}
+          <Zh text={zh?.p} block />
+          {q.type === 'count' && <ol class="statements" lang="ja">{q.statements!.map((s, i) => <li><span class="key">{STATEMENT_MARKS[i]}</span><span>{s}<Zh text={zh?.s?.[i]} /></span></li>)}</ol>}
           <div class="choices" lang="ja">
             {q.choices!.map((c, i) => (
               <button type="button" class={`choice ${choiceState(i, q.answer, answer as number | undefined)}`} aria-pressed={answer === i} disabled={!onChoose || reveal} onClick={() => onChoose?.(i)}>
-                <span class="key">{i + 1}</span>{c}
+                <span class="key">{i + 1}</span><span>{c}<Zh text={zh?.c?.[q.order?.[i] ?? i]} ja={c} /></span>
               </button>
             ))}
           </div>
@@ -326,6 +343,7 @@ function QuestionView({ q, answer, reveal, onChoose, story, hideStory }: QVProps
         <div class="explain">
           <p><strong>{gradeQuestion(q, answer).correct === gradeQuestion(q, answer).total ? '✓ 答對了' : '✗ 答錯了'}</strong></p>
           <p lang="ja">{q.explanation}</p>
+          <Zh text={zh?.e} block />
           {story && (
             <p class="small muted">出處：<a href={`/heritage/${story.slug}/`}><span lang="ja">{story.title}</span></a>
               {q.source.page === 'culturalproperties' ? '・構成文化財' : q.source.page === 'story' ? '・ストーリー' : ''}
