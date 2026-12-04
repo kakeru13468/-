@@ -292,13 +292,13 @@ function QuestionView({ q, answer, reveal, onChoose, story, hideStory }: QVProps
       {story && !hideStory && <p class="q-story"><a href={`/heritage/${story.slug}/`} target="_blank" rel="noopener">#{story.slug} <span lang="ja">{story.title}</span></a></p>}
       {q.type === 'cloze' ? (
         <>
-          <p class="q-prompt">{q.prompt.split(/(【[①-⑧]】)/).map((part) => /【[①-⑧]】/.test(part) ? <mark>{part.slice(1, 2)}</mark> : part)}</p>
+          <p class="q-prompt" lang="ja">{q.prompt.split(/(【[①-⑧]】)/).map((part) => /【[①-⑧]】/.test(part) ? <mark>{part.slice(1, 2)}</mark> : part)}</p>
           {q.blanks!.map((b, bi) => {
             const picked = Array.isArray(answer) ? answer[bi] : undefined;
             return (
               <fieldset class="blank">
                 <legend>{CLOZE_MARKS[bi]}</legend>
-                <div class="choices">
+                <div class="choices" lang="ja">
                   {b.choices.map((c, i) => (
                     <button type="button" class={`choice ${choiceState(i, b.answer, picked)}`} aria-pressed={picked === i} disabled={!onChoose || reveal} onClick={() => onChoose?.(i, bi)}>
                       <span class="key">{LETTERS[i]}</span>{c}
@@ -311,9 +311,9 @@ function QuestionView({ q, answer, reveal, onChoose, story, hideStory }: QVProps
         </>
       ) : (
         <>
-          <p class="q-prompt">{q.prompt}</p>
-          {q.type === 'count' && <ol class="statements">{q.statements!.map((s, i) => <li><span class="key">{STATEMENT_MARKS[i]}</span>{s}</li>)}</ol>}
-          <div class="choices">
+          <p class="q-prompt" lang="ja">{q.prompt}</p>
+          {q.type === 'count' && <ol class="statements" lang="ja">{q.statements!.map((s, i) => <li><span class="key">{STATEMENT_MARKS[i]}</span>{s}</li>)}</ol>}
+          <div class="choices" lang="ja">
             {q.choices!.map((c, i) => (
               <button type="button" class={`choice ${choiceState(i, q.answer, answer as number | undefined)}`} aria-pressed={answer === i} disabled={!onChoose || reveal} onClick={() => onChoose?.(i)}>
                 <span class="key">{i + 1}</span>{c}
@@ -325,7 +325,7 @@ function QuestionView({ q, answer, reveal, onChoose, story, hideStory }: QVProps
       {reveal && (
         <div class="explain">
           <p><strong>{gradeQuestion(q, answer).correct === gradeQuestion(q, answer).total ? '✓ 答對了' : '✗ 答錯了'}</strong></p>
-          <p>{q.explanation}</p>
+          <p lang="ja">{q.explanation}</p>
           {story && (
             <p class="small muted">出處：<a href={`/heritage/${story.slug}/`}><span lang="ja">{story.title}</span></a>
               {q.source.page === 'culturalproperties' ? '・構成文化財' : q.source.page === 'story' ? '・ストーリー' : ''}
