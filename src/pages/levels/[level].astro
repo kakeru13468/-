@@ -1,4 +1,5 @@
 ---
+import { u } from '../../lib/url';
 import Base from '../../layouts/Base.astro';
 import { LEVELS, type Level } from '../../lib/quiz';
 import { GUIDE, SYSTEM_FACTS } from '../../lib/levelGuide';
@@ -26,8 +27,8 @@ const faq = {
   <h1>日本遺産検定 {L.name} <span class="stars" aria-label={`難度 ${L.stars}`}>{'★'.repeat(L.stars)}{'☆'.repeat(3 - L.stars)}</span></h1>
   <p class="lead">{L.desc}</p>
   <div class="actions">
-    <a class="btn btn-primary" href={`/exam/${level}/`}>開始{L.name}模擬考</a>
-    <a class="btn" href={`/practice/?level=${level}`}>分項練習（{qn} 題）</a>
+    <a class="btn btn-primary" href={u(`/exam/${level}/`)}>開始{L.name}模擬考</a>
+    <a class="btn" href={u(`/practice/?level=${level}`)}>分項練習（{qn} 題）</a>
   </div>
 
   <h2>出題範圍</h2>
@@ -48,7 +49,7 @@ const faq = {
   <div class="grid points">
     {withPoints.map((h) => (
       <div class="card">
-        <h3><a href={`/heritage/${h.slug}/`}>#{h.slug} <span lang="ja">{h.title}</span></a></h3>
+        <h3><a href={u(`/heritage/${h.slug}/`)}>#{h.slug} <span lang="ja">{h.title}</span></a></h3>
         <p class="small muted">{h.zh!.title}</p>
         <ul>{(h.zh as any)[key].map((p: string) => <li>{p}</li>)}</ul>
       </div>

@@ -1,4 +1,5 @@
 ---
+import { u } from '../../lib/url';
 import Base from '../../layouts/Base.astro';
 import HeritageExplorer from '../../components/HeritageExplorer';
 import { heritageIndex, heritages } from '../../lib/data';
@@ -7,7 +8,7 @@ const ld = {
   '@context': 'https://schema.org', '@type': 'ItemList', name: '日本遺產 104 個故事一覽',
   numberOfItems: heritages.length,
   itemListElement: heritages.map((h, i) => ({
-    '@type': 'ListItem', position: i + 1, name: h.title, url: new URL(`/heritage/${h.slug}/`, Astro.site).href,
+    '@type': 'ListItem', position: i + 1, name: h.title, url: new URL(u(`/heritage/${h.slug}/`), Astro.site).href,
   })),
 };
 ---

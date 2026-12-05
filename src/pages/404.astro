@@ -1,7 +1,8 @@
 ---
+import { u } from '../lib/url';
 import Base from '../layouts/Base.astro';
 ---
 <Base title="找不到頁面" description="找不到這個頁面。" noindex>
   <h1>找不到這個頁面</h1>
-  <p><a href="/">回首頁</a>・<a href="/heritage/">遺產總覽</a></p>
+  <p><a href={u('/')}>回首頁</a>・<a href={u('/heritage/')}>遺產總覽</a></p>
 </Base>

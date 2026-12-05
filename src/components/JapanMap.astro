@@ -76,6 +76,7 @@ const { compact = false } = Astro.props as { compact?: boolean };
 </div>
 
 <script>
+  import { BASE } from '../lib/url';
   const prefZh = (p: string) => p.replace(/県$/, '縣').replace('静岡', '靜岡').replace('広島', '廣島').replace('徳島', '德島').replace('鹿児島', '鹿兒島').replace('沖縄', '沖繩');
   const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
   for (const root of document.querySelectorAll<HTMLElement>('[data-map]')) {
@@ -89,7 +90,7 @@ const { compact = false } = Astro.props as { compact?: boolean };
       root.querySelector<HTMLElement>('[data-result]')!.hidden = false;
       root.querySelector('[data-title]')!.textContent = `${prefZh(pref)}（${list.length} 個）`;
       root.querySelector('[data-list]')!.innerHTML = list.map((h: any) => `
-        <li><a href="/heritage/${h.slug}/">
+        <li><a href="${BASE}heritage/${h.slug}/">
           <span class="h-num">#${h.slug}・${h.year} 年度</span>
           <span class="h-title" lang="ja">${esc(h.title)}</span>
           ${h.zh ? `<span class="h-zh">${esc(h.zh)}</span>` : ''}

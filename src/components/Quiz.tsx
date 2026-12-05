@@ -1,3 +1,4 @@
+import { u } from '../lib/url';
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import {
   LEVELS, buildExam, grade, gradeQuestion, shuffle, shuffleChoices, rng, itemCount,
@@ -15,7 +16,7 @@ const STATEMENT_MARKS = ['ア', 'イ', 'ウ', 'エ', 'オ'];
 const fmt = (s: number) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
 
 async function fetchBank(): Promise<Bank> {
-  const r = await fetch('/data/questions.json');
+  const r = await fetch(u('/data/questions.json'));
   if (!r.ok) throw new Error('題庫載入失敗');
   return r.json();
 }
@@ -40,7 +41,7 @@ export default function Quiz({ mode, level: initialLevel }: Props) {
   const [showZh, setShowZh] = useState(true);
   useEffect(() => {
     if (phase !== 'done' || zh) return;
-    fetch('/data/questions-zh.json').then((r) => (r.ok ? r.json() : null)).then((d) => d && setZh(d)).catch(() => {});
+    fetch(u('/data/questions-zh.json')).then((r) => (r.ok ? r.json() : null)).then((d) => d && setZh(d)).catch(() => {});
   }, [phase, zh]);
   const topRef = useRef<HTMLDivElement>(null);
 
@@ -217,7 +218,7 @@ export default function Quiz({ mode, level: initialLevel }: Props) {
           <div class="row">
             <button class="btn btn-primary" onClick={start}>再來一次</button>
             <button class="btn" onClick={() => setPhase('setup')}>回設定</button>
-            {result.wrongIds.length > 0 && <a class="btn" href="/review/">到錯題本</a>}
+            {result.wrongIds.length > 0 && <a class="btn" href={u('/review/')}>到錯題本</a>}
           </div>
         </div>
         <div class="review-head">
@@ -304,7 +305,7 @@ function QuestionView({ q, answer, reveal, onChoose, story, hideStory, zh }: QVP
   };
   return (
     <div class="qv">
-      {story && !hideStory && <p class="q-story"><a href={`/heritage/${story.slug}/`} target="_blank" rel="noopener">#{story.slug} <span lang="ja">{story.title}</span></a></p>}
+      {story && !hideStory && <p class="q-story"><a href={u(`/heritage/${story.slug}/`)} target="_blank" rel="noopener">#{story.slug} <span lang="ja">{story.title}</span></a></p>}
       {q.type === 'cloze' ? (
         <>
           <p class="q-prompt" lang="ja">{markBlanks(q.prompt)}</p>
@@ -345,7 +346,7 @@ function QuestionView({ q, answer, reveal, onChoose, story, hideStory, zh }: QVP
           <p lang="ja">{q.explanation}</p>
           <Zh text={zh?.e} block />
           {story && (
-            <p class="small muted">出處：<a href={`/heritage/${story.slug}/`}><span lang="ja">{story.title}</span></a>
+            <p class="small muted">出處：<a href={u(`/heritage/${story.slug}/`)}><span lang="ja">{story.title}</span></a>
               {q.source.page === 'culturalproperties' ? '・構成文化財' : q.source.page === 'story' ? '・ストーリー' : ''}
               {q.source.section && <>「<span lang="ja">{q.source.section}</span>」</>}
             </p>

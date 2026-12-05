@@ -1,4 +1,5 @@
 ---
+import { u } from '../../lib/url';
 import Base from '../../layouts/Base.astro';
 import { LEVELS, type Level } from '../../lib/quiz';
 import { GUIDE } from '../../lib/levelGuide';
@@ -22,6 +23,6 @@ const levels: Level[] = [3, 2, 1];
     </table>
   </div>
   <div class="grid grid-3" style="margin-top:24px">
-    {levels.map((l) => <a class="btn" href={`/levels/${l}/`}>{LEVELS[l].name}詳細重點 →</a>)}
+    {levels.map((l) => <a class="btn" href={u(`/levels/${l}/`)}>{LEVELS[l].name}詳細重點 →</a>)}
   </div>
 </Base>

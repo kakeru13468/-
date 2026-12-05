@@ -1,4 +1,5 @@
 ---
+import { u } from '../lib/url';
 import '@fontsource-variable/noto-sans-tc';
 import '../styles/global.css';
 
@@ -17,19 +18,19 @@ const fullTitle = title === SITE_NAME ? title : `${title}｜${SITE_NAME}`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const path = Astro.url.pathname;
 const nav = [
-  { href: '/heritage/', label: '遺產總覽' },
-  { href: '/map/', label: '地圖' },
-  { href: '/levels/', label: '各級重點' },
-  { href: '/exam/', label: '模擬考' },
-  { href: '/practice/', label: '分項練習' },
-  { href: '/review/', label: '錯題本' },
+  { href: u('/heritage/'), label: '遺產總覽' },
+  { href: u('/map/'), label: '地圖' },
+  { href: u('/levels/'), label: '各級重點' },
+  { href: u('/exam/'), label: '模擬考' },
+  { href: u('/practice/'), label: '分項練習' },
+  { href: u('/review/'), label: '錯題本' },
 ];
 const breadcrumbLd = crumbs.length
   ? {
       '@context': 'https://schema.org', '@type': 'BreadcrumbList',
       itemListElement: [{ name: '首頁', href: '/' }, ...crumbs].map((c, i) => ({
         '@type': 'ListItem', position: i + 1, name: c.name,
-        ...(c.href ? { item: new URL(c.href, Astro.site).href } : {}),
+        ...(c.href ? { item: new URL(u(c.href), Astro.site).href } : {}),
       })),
     }
   : null;
@@ -44,8 +45,8 @@ const ld = [breadcrumbLd, ...(Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd]
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
   {noindex && <meta name="robots" content="noindex" />}
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-  <link rel="sitemap" href="/sitemap-index.xml" />
+  <link rel="icon" href={u('/favicon.svg')} type="image/svg+xml" />
+  <link rel="sitemap" href={u('/sitemap-index.xml')} />
   <meta name="theme-color" content="#a8322d" />
   <meta property="og:site_name" content={SITE_NAME} />
   <meta property="og:type" content={ogType} />
@@ -60,7 +61,7 @@ const ld = [breadcrumbLd, ...(Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd]
   <a class="skip" href="#main">跳到主要內容</a>
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28" />{SITE_NAME}</a>
+      <a class="brand" href={u('/')}><img src={u('/favicon.svg')} alt="" width="28" height="28" />{SITE_NAME}</a>
       <nav class="nav" aria-label="主選單">
         {nav.map((n) => <a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>{n.label}</a>)}
       </nav>
@@ -71,8 +72,8 @@ const ld = [breadcrumbLd, ...(Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd]
       {crumbs.length > 0 && (
         <nav class="breadcrumb" aria-label="麵包屑">
           <ol>
-            <li><a href="/">首頁</a></li>
-            {crumbs.map((c) => <li>{c.href ? <a href={c.href}>{c.name}</a> : <span aria-current="page">{c.name}</span>}</li>)}
+            <li><a href={u('/')}>首頁</a></li>
+            {crumbs.map((c) => <li>{c.href ? <a href={u(c.href)}>{c.name}</a> : <span aria-current="page">{c.name}</span>}</li>)}
           </ol>
         </nav>
       )}
@@ -82,7 +83,7 @@ const ld = [breadcrumbLd, ...(Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd]
   <footer class="site-footer">
     <div class="container">
       <p><strong>{SITE_NAME}</strong> 是非官方的個人練習網站，與日本遺產普及協會（日本遺産検定）及日本文化廳無關。</p>
-      <p>遺產資料出典：<a href="https://japan-heritage.bunka.go.jp/ja/" target="_blank" rel="noopener">日本遺産ポータルサイト</a>（文化庁），本站依其內容加工作成。題目為本站原創。<a href="/about/">資料來源與版權說明</a></p>
+      <p>遺產資料出典：<a href="https://japan-heritage.bunka.go.jp/ja/" target="_blank" rel="noopener">日本遺産ポータルサイト</a>（文化庁），本站依其內容加工作成。題目為本站原創。<a href={u('/about/')}>資料來源與版權說明</a></p>
     </div>
   </footer>
 </body>

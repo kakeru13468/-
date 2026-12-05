@@ -1,3 +1,4 @@
+import { u } from '../lib/url';
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import type { HeritageIndexItem } from '../lib/data';
 import { REGIONS, PERIODS, THEMES_ZH, periodZh, type RegionKey } from '../lib/regions';
@@ -124,7 +125,7 @@ export default function HeritageExplorer({ items }: Props) {
         <ul class="h-list">
           {list.map((i) => (
             <li key={i.id}>
-              <a class="h-card" href={`/heritage/${i.slug}/`}>
+              <a class="h-card" href={u(`/heritage/${i.slug}/`)}>
                 <span class="h-num">#{i.slug}</span>
                 <span class="h-title" lang="ja">{i.title}</span>
                 {i.zh && <span class="h-zh">{i.zh}</span>}

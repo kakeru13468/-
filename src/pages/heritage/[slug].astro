@@ -1,4 +1,5 @@
 ---
+import { u } from '../../lib/url';
 import Base from '../../layouts/Base.astro';
 import { heritages, regionLabel, prefZh, type Heritage } from '../../lib/data';
 import { periodZh, THEMES_ZH } from '../../lib/regions';
@@ -18,7 +19,7 @@ const cpsCollapsed = h.culturalProperties.length > 15;
 const ld = {
   '@context': 'https://schema.org', '@type': ['TouristAttraction', 'LandmarksOrHistoricalBuildings'],
   name: h.title, alternateName: zh?.title, description: desc,
-  url: new URL(`/heritage/${h.slug}/`, Astro.site).href,
+  url: new URL(u(`/heritage/${h.slug}/`), Astro.site).href,
   address: h.prefectures.map((p) => ({ '@type': 'PostalAddress', addressRegion: p, addressCountry: 'JP' })),
   isBasedOn: h.sourceUrl,
   inLanguage: 'zh-Hant-TW',
@@ -39,9 +40,9 @@ const ld = {
       </dl>
       <div class="actions">
         {h.questionCount > 0
-          ? <a class="btn btn-primary" href={`/practice/?story=${h.id}`}>練習這個遺產（{h.questionCount} 題）</a>
+          ? <a class="btn btn-primary" href={u(`/practice/?story=${h.id}`)}>練習這個遺產（{h.questionCount} 題）</a>
           : <span class="tag">題目準備中</span>}
-        <a class="btn" href={`/map/?pref=${encodeURIComponent(h.prefectures[0])}`}>在地圖上看</a>
+        <a class="btn" href={u(`/map/?pref=${encodeURIComponent(h.prefectures[0])}`)}>在地圖上看</a>
         <a class="btn" href={h.sourceUrl} target="_blank" rel="noopener">日本遺産ポータルサイト原頁 ↗</a>
       </div>
     </header>
@@ -103,8 +104,8 @@ const ld = {
     </section>
 
     <nav class="pager" aria-label="上一個與下一個遺產">
-      {prev ? <a href={`/heritage/${prev.slug}/`} rel="prev">← #{prev.slug} <span lang="ja">{prev.title}</span></a> : <span />}
-      {next ? <a href={`/heritage/${next.slug}/`} rel="next">#{next.slug} <span lang="ja">{next.title}</span> →</a> : <span />}
+      {prev ? <a href={u(`/heritage/${prev.slug}/`)} rel="prev">← #{prev.slug} <span lang="ja">{prev.title}</span></a> : <span />}
+      {next ? <a href={u(`/heritage/${next.slug}/`)} rel="next">#{next.slug} <span lang="ja">{next.title}</span> →</a> : <span />}
     </nav>
   </article>
 </Base>
